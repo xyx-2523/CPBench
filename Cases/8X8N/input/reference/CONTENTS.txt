@@ -1,0 +1,6 @@
+CPBench reference data for 8X8N
+complex.pdb: native benchmark complex split
+receptor.pdb / ligand.pdb: receptor and cyclic-peptide chains
+receptor.fasta / ligand.fasta: one-letter sequences
+ligand_parent_letters.fasta: parent amino-acid sequence
+ligand.smi: formal ligand SMILES when available

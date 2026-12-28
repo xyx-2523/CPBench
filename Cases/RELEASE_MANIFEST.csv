@@ -1,0 +1,414 @@
+﻿case_id,model,input_files,output_files,top1_policy
+7QUX,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_7qux.cif,single official top-1 output
+7QUX,CyclicBoltz1,input.yaml;msa/7qux_A.csv;command.sh,7qux_model_0.pdb;confidence_7qux_model_0.json;plddt_7qux_model_0.npz,model_0
+7R0C,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_7r0c.cif,single official top-1 output
+7R0C,HighFold3,7R0C_HF3_args.txt;7R0C_HF3_input.json;command.sh,7r0c_model.cif;ranking_scores.csv,single official top-1 output
+7R0C,CyclicBoltz1,input.yaml;msa/7r0c_A.csv;command.sh,7r0c_model_0.pdb;confidence_7r0c_model_0.json;plddt_7r0c_model_0.npz,model_0
+7R1W,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_7r1w.cif,single official top-1 output
+7R1W,CyclicBoltz1,input.yaml;msa/7r1w_A.csv;msa/7r1w_B.csv;msa/7r1w_C.csv;msa/7r1w_D.csv;msa/7r1w_E.csv;command.sh,7r1w_model_0.pdb;confidence_7r1w_model_0.json;plddt_7r1w_model_0.npz,model_0
+7T10,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_7t10.cif,single official top-1 output
+7T10,HighFold1,7T10_HF1_args.txt;7T10_HF1_input.fasta;command.sh,7t10_HF1_relaxed_rank_001_alphafold2_multimer_v3_model_5_seed_000.pdb;7t10_HF1_scores_rank_001_alphafold2_multimer_v3_model_5_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+7T10,HighFold2,7T10_HF2_input.fasta;7T10_HF2_input.a3m;command.sh,7T10_unrelaxed_rank_001_alphafold2_multimer_v3_model_5_seed_000.pdb;7T10_scores_rank_001_alphafold2_multimer_v3_model_5_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+7T10,HighFold3,7T10_HF3_args.txt;7T10_HF3_input.json;command.sh,7t10_model.cif;ranking_scores.csv,single official top-1 output
+7T10,CyclicBoltz1,input.yaml;msa/7t10_R.a3m;command.sh,7t10_model_0.pdb;confidence_7t10_model_0.json;plddt_7t10_model_0.npz,model_0
+7T10,CABS-dock,7T10_CABSdock_input.command.sh;7T10_CABSdock_input.ca_restraints.txt;7T10_CABSdock_input.peptide.fasta;7T10_CABSdock_input.receptor.pdb,CABS-dock_7t10.pdb,official CABS top-1 (model_9 where available)
+7T11,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_7t11.cif,single official top-1 output
+7T11,HighFold3,7T11_HF3_args.txt;7T11_HF3_input.json;command.sh,7t11_confidences.json;7t11_model.cif;7t11_summary_confidences.json;ranking_scores.csv,single official top-1 output
+7T11,CyclicBoltz1,input.yaml;msa/7t11_R.csv;command.sh,7t11_model_0.pdb;confidence_7t11_model_0.json;plddt_7t11_model_0.npz,model_0
+7U6E,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_7u6e.cif,single official top-1 output
+7U6E,HighFold3,7U6E_HF3_args.txt;7U6E_HF3_input.json;command.sh,7u6e_confidences.json;7u6e_model.cif;7u6e_summary_confidences.json;ranking_scores.csv,single official top-1 output
+7U6E,CyclicBoltz1,input.yaml;msa/7u6e_E.csv;msa/7u6e_F.csv;command.sh,7u6e_model_0.pdb;confidence_7u6e_model_0.json;plddt_7u6e_model_0.npz,model_0
+7UCX,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_7ucx.cif,single official top-1 output
+7UCX,HighFold1,7UCX_HF1_args.txt;7UCX_HF1_input.fasta;command.sh,7ucx_HF1_relaxed_rank_001_alphafold2_multimer_v3_model_3_seed_000.pdb;7ucx_HF1_scores_rank_001_alphafold2_multimer_v3_model_3_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+7UCX,HighFold2,7UCX_HF2_input.fasta;7UCX_HF2_input.a3m;command.sh,7UCX_unrelaxed_rank_001_alphafold2_multimer_v3_model_3_seed_000.pdb;7UCX_scores_rank_001_alphafold2_multimer_v3_model_3_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+7UCX,HighFold3,7UCX_HF3_args.txt;7UCX_HF3_input.json;command.sh,7ucx_model.cif;ranking_scores.csv,single official top-1 output
+7UCX,CyclicBoltz1,input.yaml;msa/7ucx_H.csv;msa/7ucx_L.csv;command.sh,7ucx_model_0.pdb;confidence_7ucx_model_0.json;plddt_7ucx_model_0.npz,model_0
+7UCX,CABS-dock,7UCX_CABSdock_input.command.sh;7UCX_CABSdock_input.ca_restraints.txt;7UCX_CABSdock_input.peptide.fasta;7UCX_CABSdock_input.receptor.pdb,CABS-dock_7ucx.pdb,official CABS top-1 (model_9 where available)
+7WJ5,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_7wj5.cif,single official top-1 output
+7WJ5,HighFold1,7WJ5_HF1_args.txt;7WJ5_HF1_input.fasta;command.sh,7wj5_HF1_relaxed_rank_001_alphafold2_multimer_v3_model_5_seed_000.pdb;7wj5_HF1_scores_rank_001_alphafold2_multimer_v3_model_5_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+7WJ5,HighFold2,7WJ5_HF2_input.fasta;7WJ5_HF2_input.a3m;command.sh,7WJ5_unrelaxed_rank_001_alphafold2_multimer_v3_model_5_seed_000.pdb;7WJ5_scores_rank_001_alphafold2_multimer_v3_model_5_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+7WJ5,HighFold3,7WJ5_HF3_args.txt;7WJ5_HF3_input.json;command.sh,7wj5_model.cif;ranking_scores.csv,single official top-1 output
+7WJ5,CyclicBoltz1,input.yaml;msa/7wj5_R.a3m;command.sh,7wj5_model_0.pdb;confidence_7wj5_model_0.json;plddt_7wj5_model_0.npz,model_0
+7WJ5,CABS-dock,7WJ5_CABSdock_input.command.sh;7WJ5_CABSdock_input.ca_restraints.txt;7WJ5_CABSdock_input.peptide.fasta;7WJ5_CABSdock_input.receptor.pdb,CABS-dock_7wj5.pdb,official CABS top-1 (model_9 where available)
+7XAT,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_7xat.cif,single official top-1 output
+7XAT,HighFold1,7XAT_HF1_args.txt;7XAT_HF1_input.fasta;command.sh,7xat_HF1_relaxed_rank_001_alphafold2_multimer_v3_model_5_seed_000.pdb;7xat_HF1_scores_rank_001_alphafold2_multimer_v3_model_5_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+7XAT,HighFold2,7XAT_HF2_input.fasta;7XAT_HF2_input.a3m;command.sh,7XAT_unrelaxed_rank_001_alphafold2_multimer_v3_model_5_seed_000.pdb;7XAT_scores_rank_001_alphafold2_multimer_v3_model_5_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+7XAT,HighFold3,7XAT_HF3_args.txt;7XAT_HF3_input.json;command.sh,7xat_model.cif;ranking_scores.csv,single official top-1 output
+7XAT,CyclicBoltz1,input.yaml;msa/7xat_A.a3m;command.sh,7xat_model_0.pdb;confidence_7xat_model_0.json;plddt_7xat_model_0.npz,model_0
+7XAT,CABS-dock,7XAT_CABSdock_input.command.sh;7XAT_CABSdock_input.ca_restraints.txt;7XAT_CABSdock_input.peptide.fasta;7XAT_CABSdock_input.receptor.pdb,CABS-dock_7xat.pdb,official CABS top-1 (model_9 where available)
+7XAU,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_7xau.cif,single official top-1 output
+7XAU,HighFold2,7XAU_HF2_input.fasta;7XAU_HF2_input.a3m;command.sh,7XAU_unrelaxed_rank_001_alphafold2_multimer_v3_model_1_seed_000.pdb;7XAU_scores_rank_001_alphafold2_multimer_v3_model_1_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+7XAU,HighFold3,7XAU_HF3_args.txt;7XAU_HF3_input.json;command.sh,7xau_confidences.json;7xau_model.cif;7xau_summary_confidences.json;ranking_scores.csv,single official top-1 output
+7XAU,CyclicBoltz1,input.yaml;msa/7xau_A.csv;command.sh,7xau_model_0.pdb;confidence_7xau_model_0.json;plddt_7xau_model_0.npz,model_0
+7XAV,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_7xav.cif,single official top-1 output
+7XAV,HighFold2,7XAV_HF2_input.fasta;7XAV_HF2_input.a3m;command.sh,7XAV_unrelaxed_rank_001_alphafold2_multimer_v3_model_1_seed_000.pdb;7XAV_scores_rank_001_alphafold2_multimer_v3_model_1_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+7XAV,HighFold3,7XAV_HF3_args.txt;7XAV_HF3_input.json;command.sh,7xav_confidences.json;7xav_model.cif;7xav_summary_confidences.json;ranking_scores.csv,single official top-1 output
+7XAV,CyclicBoltz1,input.yaml;msa/7xav_A.csv;command.sh,7xav_model_0.pdb;confidence_7xav_model_0.json;plddt_7xav_model_0.npz,model_0
+7XMR,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_7xmr.cif,single official top-1 output
+7XMR,HighFold1,7XMR_HF1_args.txt;7XMR_HF1_input.fasta;command.sh,7xmr_HF1_relaxed_rank_001_alphafold2_multimer_v3_model_5_seed_000.pdb;7xmr_HF1_scores_rank_001_alphafold2_multimer_v3_model_5_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+7XMR,HighFold2,7XMR_HF2_input.fasta;7XMR_HF2_input.a3m;command.sh,7XMR_unrelaxed_rank_001_alphafold2_multimer_v3_model_1_seed_000.pdb;7XMR_scores_rank_001_alphafold2_multimer_v3_model_1_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+7XMR,HighFold3,7XMR_HF3_args.txt;7XMR_HF3_input.json;command.sh,7xmr_model.cif;ranking_scores.csv,single official top-1 output
+7XMR,CyclicBoltz1,input.yaml;msa/7xmr_R.a3m;command.sh,7xmr_model_0.pdb;confidence_7xmr_model_0.json;plddt_7xmr_model_0.npz,model_0
+7XMR,CABS-dock,7XMR_CABSdock_input.command.sh;7XMR_CABSdock_input.ca_restraints.txt;7XMR_CABSdock_input.peptide.fasta;7XMR_CABSdock_input.receptor.pdb,CABS-dock_7xmr.pdb,official CABS top-1 (model_9 where available)
+7XMS,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_7xms.cif,single official top-1 output
+7XMS,HighFold1,7XMS_HF1_args.txt;7XMS_HF1_input.fasta;command.sh,7xms_HF1_relaxed_rank_001_alphafold2_multimer_v3_model_2_seed_000.pdb;7xms_HF1_scores_rank_001_alphafold2_multimer_v3_model_2_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+7XMS,HighFold2,7XMS_HF2_input.fasta;7XMS_HF2_input.a3m;command.sh,7XMS_unrelaxed_rank_001_alphafold2_multimer_v3_model_3_seed_000.pdb;7XMS_scores_rank_001_alphafold2_multimer_v3_model_3_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+7XMS,HighFold3,7XMS_HF3_args.txt;7XMS_HF3_input.json;command.sh,7xms_model.cif;ranking_scores.csv,single official top-1 output
+7XMS,CyclicBoltz1,input.yaml;msa/7xms_R.a3m;command.sh,7xms_model_0.pdb;confidence_7xms_model_0.json;plddt_7xms_model_0.npz,model_0
+7XMS,CABS-dock,7XMS_CABSdock_input.command.sh;7XMS_CABSdock_input.ca_restraints.txt;7XMS_CABSdock_input.peptide.fasta;7XMS_CABSdock_input.receptor.pdb,CABS-dock_7xms.pdb,official CABS top-1 (model_9 where available)
+7XNA,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_7xna.cif,single official top-1 output
+7XNA,HighFold3,7XNA_HF3_args.txt;7XNA_HF3_input.json;command.sh,7xna_confidences.json;7xna_model.cif;7xna_summary_confidences.json;ranking_scores.csv,single official top-1 output
+7XNA,CyclicBoltz1,input.yaml;msa/7xna_A.csv;command.sh,7xna_model_0.pdb;confidence_7xna_model_0.json;plddt_7xna_model_0.npz,model_0
+7Y24,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_7y24.cif,single official top-1 output
+7Y24,HighFold2,7Y24_HF2_input.fasta;7Y24_HF2_input.a3m;command.sh,7Y24_unrelaxed_rank_001_alphafold2_multimer_v3_model_1_seed_000.pdb;7Y24_scores_rank_001_alphafold2_multimer_v3_model_1_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+7Y24,HighFold3,7Y24_HF3_args.txt;7Y24_HF3_input.json;command.sh,7y24_confidences.json;7y24_model.cif;7y24_summary_confidences.json;ranking_scores.csv,single official top-1 output
+7Y24,CyclicBoltz1,input.yaml;msa/7y24_E.csv;command.sh,7y24_model_0.pdb;confidence_7y24_model_0.json;plddt_7y24_model_0.npz,model_0
+7Y26,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_7y26.cif,single official top-1 output
+7Y26,HighFold2,7Y26_HF2_input.fasta;7Y26_HF2_input.a3m;command.sh,7Y26_unrelaxed_rank_001_alphafold2_multimer_v3_model_1_seed_000.pdb;7Y26_scores_rank_001_alphafold2_multimer_v3_model_1_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+7Y26,HighFold3,7Y26_HF3_args.txt;7Y26_HF3_input.json;command.sh,7y26_confidences.json;7y26_model.cif;7y26_summary_confidences.json;ranking_scores.csv,single official top-1 output
+7Y26,CyclicBoltz1,input.yaml;msa/7y26_E.csv;command.sh,7y26_model_0.pdb;confidence_7y26_model_0.json;plddt_7y26_model_0.npz,model_0
+7Y27,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_7y27.cif,single official top-1 output
+7Y27,HighFold1,7Y27_HF1_args.txt;7Y27_HF1_input.fasta;command.sh,7y27_HF1_relaxed_rank_001_alphafold2_multimer_v3_model_1_seed_000.pdb;7y27_HF1_scores_rank_001_alphafold2_multimer_v3_model_1_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+7Y27,HighFold2,7Y27_HF2_input.fasta;7Y27_HF2_input.a3m;command.sh,7Y27_unrelaxed_rank_001_alphafold2_multimer_v3_model_4_seed_000.pdb;7Y27_scores_rank_001_alphafold2_multimer_v3_model_4_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+7Y27,HighFold3,7Y27_HF3_args.txt;7Y27_HF3_input.json;command.sh,7y27_model.cif;ranking_scores.csv,single official top-1 output
+7Y27,CyclicBoltz1,input.yaml;msa/7y27_E.a3m;command.sh,7y27_model_0.pdb;confidence_7y27_model_0.json;plddt_7y27_model_0.npz,model_0
+7Y27,CABS-dock,7Y27_CABSdock_input.command.sh;7Y27_CABSdock_input.ca_restraints.txt;7Y27_CABSdock_input.peptide.fasta;7Y27_CABSdock_input.receptor.pdb,CABS-dock_7y27.pdb,official CABS top-1 (model_9 where available)
+7YB8,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_7yb8.cif,single official top-1 output
+7YB8,HighFold1,7YB8_HF1_args.txt;7YB8_HF1_input.fasta;command.sh,7yb8_HF1_relaxed_rank_001_alphafold2_multimer_v3_model_2_seed_000.pdb;7yb8_HF1_scores_rank_001_alphafold2_multimer_v3_model_2_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+7YB8,HighFold2,7YB8_HF2_input.fasta;7YB8_HF2_input.a3m;command.sh,7YB8_unrelaxed_rank_001_alphafold2_multimer_v3_model_4_seed_000.pdb;7YB8_scores_rank_001_alphafold2_multimer_v3_model_4_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+7YB8,HighFold3,7YB8_HF3_args.txt;7YB8_HF3_input.json;command.sh,7yb8_model.cif;ranking_scores.csv,single official top-1 output
+7YB8,CyclicBoltz1,input.yaml;msa/7yb8_A.a3m;command.sh,7yb8_model_0.pdb;confidence_7yb8_model_0.json;plddt_7yb8_model_0.npz,model_0
+7YB8,CABS-dock,7YB8_CABSdock_input.command.sh;7YB8_CABSdock_input.ca_restraints.txt;7YB8_CABSdock_input.peptide.fasta;7YB8_CABSdock_input.receptor.pdb,CABS-dock_7yb8.pdb,official CABS top-1 (model_9 where available)
+7YB9,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_7yb9.cif,single official top-1 output
+7YB9,HighFold1,7YB9_HF1_args.txt;7YB9_HF1_input.fasta;command.sh,7yb9_HF1_relaxed_rank_001_alphafold2_multimer_v3_model_2_seed_000.pdb;7yb9_HF1_scores_rank_001_alphafold2_multimer_v3_model_2_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+7YB9,HighFold2,7YB9_HF2_input.fasta;7YB9_HF2_input.a3m;command.sh,7YB9_unrelaxed_rank_001_alphafold2_multimer_v3_model_5_seed_000.pdb;7YB9_scores_rank_001_alphafold2_multimer_v3_model_5_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+7YB9,HighFold3,7YB9_HF3_args.txt;7YB9_HF3_input.json;command.sh,7yb9_model.cif;ranking_scores.csv,single official top-1 output
+7YB9,CyclicBoltz1,input.yaml;msa/7yb9_A.a3m;command.sh,7yb9_model_0.pdb;confidence_7yb9_model_0.json;plddt_7yb9_model_0.npz,model_0
+7YB9,CABS-dock,7YB9_CABSdock_input.command.sh;7YB9_CABSdock_input.ca_restraints.txt;7YB9_CABSdock_input.peptide.fasta;7YB9_CABSdock_input.receptor.pdb,CABS-dock_7yb9.pdb,official CABS top-1 (model_9 where available)
+7YBC,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_7ybc.cif,single official top-1 output
+7YBC,HighFold1,7YBC_HF1_args.txt;7YBC_HF1_input.fasta;command.sh,7ybc_HF1_relaxed_rank_001_alphafold2_multimer_v3_model_2_seed_000.pdb;7ybc_HF1_scores_rank_001_alphafold2_multimer_v3_model_2_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+7YBC,HighFold2,7YBC_HF2_input.fasta;7YBC_HF2_input.a3m;command.sh,7YBC_unrelaxed_rank_001_alphafold2_multimer_v3_model_4_seed_000.pdb;7YBC_scores_rank_001_alphafold2_multimer_v3_model_4_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+7YBC,HighFold3,7YBC_HF3_args.txt;7YBC_HF3_input.json;command.sh,7ybc_model.cif;ranking_scores.csv,single official top-1 output
+7YBC,CyclicBoltz1,input.yaml;msa/7ybc_A.a3m;command.sh,7ybc_model_0.pdb;confidence_7ybc_model_0.json;plddt_7ybc_model_0.npz,model_0
+7YBC,CABS-dock,7YBC_CABSdock_input.command.sh;7YBC_CABSdock_input.ca_restraints.txt;7YBC_CABSdock_input.peptide.fasta;7YBC_CABSdock_input.receptor.pdb,CABS-dock_7ybc.pdb,official CABS top-1 (model_9 where available)
+8ACK,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_8ack.cif,single official top-1 output
+8ACK,CyclicBoltz1,input.yaml;msa/8ack_A.a3m;command.sh,8ack_model_0.pdb;confidence_8ack_model_0.json;plddt_8ack_model_0.npz,model_0
+8DEU,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_8deu.cif,single official top-1 output
+8DEU,HighFold1,8DEU_HF1_args.txt;8DEU_HF1_input.fasta;command.sh,8deu_HF1_relaxed_rank_001_alphafold2_multimer_v3_model_4_seed_000.pdb;8deu_HF1_scores_rank_001_alphafold2_multimer_v3_model_4_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+8DEU,HighFold2,8DEU_HF2_input.fasta;8DEU_HF2_input.a3m;command.sh,8DEU_unrelaxed_rank_001_alphafold2_multimer_v3_model_5_seed_000.pdb;8DEU_scores_rank_001_alphafold2_multimer_v3_model_5_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+8DEU,HighFold3,8DEU_HF3_args.txt;8DEU_HF3_input.json;command.sh,8deu_model.cif;ranking_scores.csv,single official top-1 output
+8DEU,CyclicBoltz1,input.yaml;msa/8deu_B.a3m;command.sh,8deu_model_0.pdb;confidence_8deu_model_0.json;plddt_8deu_model_0.npz,model_0
+8DEU,CABS-dock,8DEU_CABSdock_input.command.sh;8DEU_CABSdock_input.ca_restraints.txt;8DEU_CABSdock_input.peptide.fasta;8DEU_CABSdock_input.receptor.pdb,CABS-dock_8deu.pdb,official CABS top-1 (model_9 where available)
+8DEV,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_8dev.cif,single official top-1 output
+8DEV,CyclicBoltz1,input.yaml;msa/8dev_B.a3m;command.sh,8dev_model_0.pdb;confidence_8dev_model_0.json;plddt_8dev_model_0.npz,model_0
+8DS7,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_8ds7.cif,single official top-1 output
+8DS7,HighFold1,8DS7_HF1_args.txt;8DS7_HF1_input.fasta;command.sh,8ds7_HF1_relaxed_rank_001_alphafold2_multimer_v3_model_1_seed_000.pdb;8ds7_HF1_scores_rank_001_alphafold2_multimer_v3_model_1_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+8DS7,HighFold2,8DS7_HF2_input.fasta;8DS7_HF2_input.a3m;command.sh,8DS7_unrelaxed_rank_001_alphafold2_multimer_v3_model_2_seed_000.pdb;8DS7_scores_rank_001_alphafold2_multimer_v3_model_2_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+8DS7,HighFold3,8DS7_HF3_args.txt;8DS7_HF3_input.json;command.sh,8ds7_model.cif;ranking_scores.csv,single official top-1 output
+8DS7,CyclicBoltz1,input.yaml;msa/8ds7_H.csv;msa/8ds7_L.csv;command.sh,8ds7_model_0.pdb;confidence_8ds7_model_0.json;plddt_8ds7_model_0.npz,model_0
+8DS7,CABS-dock,8DS7_CABSdock_input.command.sh;8DS7_CABSdock_input.ca_restraints.txt;8DS7_CABSdock_input.peptide.fasta;8DS7_CABSdock_input.receptor.pdb,CABS-dock_8ds7.pdb,official CABS top-1 (model_9 where available)
+8DVL,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_8dvl.cif,single official top-1 output
+8DVL,HighFold3,8DVL_HF3_args.txt;8DVL_HF3_input.json;command.sh,8dvl_model.cif;ranking_scores.csv,single official top-1 output
+8DVL,CyclicBoltz1,input.yaml;msa/8dvl_A.csv;command.sh,8dvl_model_0.pdb;confidence_8dvl_model_0.json;plddt_8dvl_model_0.npz,model_0
+8DVL,CABS-dock,8DVL_CABSdock_input.command.sh;8DVL_CABSdock_input.ca_restraints.txt;8DVL_CABSdock_input.peptide.fasta;8DVL_CABSdock_input.receptor.pdb,CABS-dock_8dvl.pdb,official CABS top-1 (model_9 where available)
+8G2M,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_8g2m.cif,single official top-1 output
+8G2M,HighFold1,8G2M_HF1_args.txt;8G2M_HF1_input.fasta;command.sh,8g2m_HF1_relaxed_rank_001_alphafold2_multimer_v3_model_4_seed_000.pdb;8g2m_HF1_scores_rank_001_alphafold2_multimer_v3_model_4_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+8G2M,HighFold2,8G2M_HF2_input.fasta;8G2M_HF2_input.a3m;command.sh,8G2M_relaxed_rank_001_alphafold2_multimer_v3_model_4_seed_000.pdb;8G2M_scores_rank_001_alphafold2_multimer_v3_model_4_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+8G2M,HighFold3,8G2M_HF3_args.txt;8G2M_HF3_input.json;command.sh,8g2m_model.cif;ranking_scores.csv,single official top-1 output
+8G2M,CyclicBoltz1,input.yaml;msa/8g2m_H.a3m;command.sh,8g2m_model_0.pdb;confidence_8g2m_model_0.json;plddt_8g2m_model_0.npz,model_0
+8G2M,CABS-dock,8G2M_CABSdock_input.command.sh;8G2M_CABSdock_input.ca_restraints.txt;8G2M_CABSdock_input.peptide.fasta;8G2M_CABSdock_input.receptor.pdb,CABS-dock_8g2m.pdb,official CABS top-1 (model_9 where available)
+8G8N,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_8g8n.cif,single official top-1 output
+8G8N,HighFold1,8G8N_HF1_args.txt;8G8N_HF1_input.fasta;command.sh,8g8n_HF1_relaxed_rank_001_alphafold2_multimer_v3_model_3_seed_000.pdb;8g8n_HF1_scores_rank_001_alphafold2_multimer_v3_model_3_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+8G8N,HighFold2,8G8N_HF2_input.fasta;8G8N_HF2_input.a3m;command.sh,8G8N_relaxed_rank_001_alphafold2_multimer_v3_model_4_seed_000.pdb;8G8N_scores_rank_001_alphafold2_multimer_v3_model_4_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+8G8N,HighFold3,8G8N_HF3_args.txt;8G8N_HF3_input.json;command.sh,8g8n_model.cif;ranking_scores.csv,single official top-1 output
+8G8N,CyclicBoltz1,input.yaml;msa/8g8n_H.a3m;command.sh,8g8n_model_0.pdb;confidence_8g8n_model_0.json;plddt_8g8n_model_0.npz,model_0
+8G8N,CABS-dock,8G8N_CABSdock_input.command.sh;8G8N_CABSdock_input.ca_restraints.txt;8G8N_CABSdock_input.peptide.fasta;8G8N_CABSdock_input.receptor.pdb,CABS-dock_8g8n.pdb,official CABS top-1 (model_9 where available)
+8GAJ,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_8gaj.cif,single official top-1 output
+8GAJ,HighFold1,8GAJ_HF1_args.txt;8GAJ_HF1_input.fasta;command.sh,8gaj_HF1_relaxed_rank_001_alphafold2_multimer_v3_model_2_seed_000.pdb;8gaj_HF1_scores_rank_001_alphafold2_multimer_v3_model_2_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+8GAJ,HighFold2,8GAJ_HF2_input.fasta;8GAJ_HF2_input.a3m;command.sh,8GAJ_relaxed_rank_001_alphafold2_multimer_v3_model_2_seed_000.pdb;8GAJ_scores_rank_001_alphafold2_multimer_v3_model_2_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+8GAJ,HighFold3,8GAJ_HF3_args.txt;8GAJ_HF3_input.json;command.sh,8gaj_confidences.json;8gaj_model.cif;8gaj_summary_confidences.json;ranking_scores.csv,single official top-1 output
+8GAJ,CyclicBoltz1,input.yaml;msa/8gaj_A.a3m;command.sh,8gaj_model_0.pdb;confidence_8gaj_model_0.json;plddt_8gaj_model_0.npz,model_0
+8GAJ,CABS-dock,8GAJ_CABSdock_input.command.sh;8GAJ_CABSdock_input.ca_restraints.txt;8GAJ_CABSdock_input.peptide.fasta;8GAJ_CABSdock_input.receptor.pdb,CABS-dock_8gaj.pdb,official CABS top-1 (model_9 where available)
+8GAK,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_8gak.cif,single official top-1 output
+8GAK,HighFold1,8GAK_HF1_args.txt;8GAK_HF1_input.fasta;command.sh,8gak_HF1_relaxed_rank_001_alphafold2_multimer_v3_model_5_seed_000.pdb;8gak_HF1_scores_rank_001_alphafold2_multimer_v3_model_5_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+8GAK,HighFold2,8GAK_HF2_input.fasta;8GAK_HF2_input.a3m;command.sh,8GAK_relaxed_rank_001_alphafold2_multimer_v3_model_2_seed_000.pdb;8GAK_scores_rank_001_alphafold2_multimer_v3_model_2_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+8GAK,HighFold3,8GAK_HF3_args.txt;8GAK_HF3_input.json;command.sh,8gak_model.cif;ranking_scores.csv,single official top-1 output
+8GAK,CyclicBoltz1,input.yaml;msa/8gak_A.a3m;command.sh,8gak_model_0.pdb;confidence_8gak_model_0.json;plddt_8gak_model_0.npz,model_0
+8GAK,CABS-dock,8GAK_CABSdock_input.command.sh;8GAK_CABSdock_input.ca_restraints.txt;8GAK_CABSdock_input.peptide.fasta;8GAK_CABSdock_input.receptor.pdb,CABS-dock_8gak.pdb,official CABS top-1 (model_9 where available)
+8GAL,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_8gal.cif,single official top-1 output
+8GAL,HighFold1,8GAL_HF1_args.txt;8GAL_HF1_input.fasta;command.sh,8gal_HF1_relaxed_rank_001_alphafold2_multimer_v3_model_2_seed_000.pdb;8gal_HF1_scores_rank_001_alphafold2_multimer_v3_model_2_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+8GAL,HighFold2,8GAL_HF2_input.fasta;8GAL_HF2_input.a3m;command.sh,8GAL_relaxed_rank_001_alphafold2_multimer_v3_model_2_seed_000.pdb;8GAL_scores_rank_001_alphafold2_multimer_v3_model_2_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+8GAL,HighFold3,8GAL_HF3_args.txt;8GAL_HF3_input.json;command.sh,8gal_model.cif;ranking_scores.csv,single official top-1 output
+8GAL,CyclicBoltz1,input.yaml;msa/8gal_A.a3m;command.sh,8gal_model_0.pdb;confidence_8gal_model_0.json;plddt_8gal_model_0.npz,model_0
+8GAL,CABS-dock,8GAL_CABSdock_input.command.sh;8GAL_CABSdock_input.ca_restraints.txt;8GAL_CABSdock_input.peptide.fasta;8GAL_CABSdock_input.receptor.pdb,CABS-dock_8gal.pdb,official CABS top-1 (model_9 where available)
+8GQA,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_8gqa.cif,single official top-1 output
+8GQA,HighFold1,8GQA_HF1_args.txt;8GQA_HF1_input.fasta;command.sh,8gqa_HF1_relaxed_rank_001_alphafold2_multimer_v3_model_2_seed_000.pdb;8gqa_HF1_scores_rank_001_alphafold2_multimer_v3_model_2_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+8GQA,HighFold2,8GQA_HF2_input.fasta;8GQA_HF2_input.a3m;command.sh,8GQA_unrelaxed_rank_001_alphafold2_multimer_v3_model_1_seed_000.pdb;8GQA_scores_rank_001_alphafold2_multimer_v3_model_1_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+8GQA,HighFold3,8GQA_HF3_args.txt;8GQA_HF3_input.json;command.sh,8gqa_model.cif;ranking_scores.csv,single official top-1 output
+8GQA,CyclicBoltz1,input.yaml;msa/8gqa_A.a3m;command.sh,8gqa_model_0.pdb;confidence_8gqa_model_0.json;plddt_8gqa_model_0.npz,model_0
+8GQA,CABS-dock,8GQA_CABSdock_input.command.sh;8GQA_CABSdock_input.ca_restraints.txt;8GQA_CABSdock_input.peptide.fasta;8GQA_CABSdock_input.receptor.pdb,CABS-dock_8gqa.pdb,official CABS top-1 (model_9 where available)
+8H8Q,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_8h8q.cif,single official top-1 output
+8H8Q,HighFold1,8H8Q_HF1_args.txt;8H8Q_HF1_input.fasta;command.sh,8h8q_HF1_relaxed_rank_001_alphafold2_multimer_v3_model_1_seed_000.pdb;8h8q_HF1_scores_rank_001_alphafold2_multimer_v3_model_1_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+8H8Q,HighFold2,8H8Q_HF2_input.fasta;8H8Q_HF2_input.a3m;command.sh,8H8Q_unrelaxed_rank_001_alphafold2_multimer_v3_model_4_seed_000.pdb;8H8Q_scores_rank_001_alphafold2_multimer_v3_model_4_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+8H8Q,HighFold3,8H8Q_HF3_args.txt;8H8Q_HF3_input.json;command.sh,8h8q_model.cif;ranking_scores.csv,single official top-1 output
+8H8Q,CyclicBoltz1,input.yaml;msa/8h8q_H.csv;msa/8h8q_L.csv;command.sh,8h8q_model_0.pdb;confidence_8h8q_model_0.json;plddt_8h8q_model_0.npz,model_0
+8H8Q,CABS-dock,8H8Q_CABSdock_input.command.sh;8H8Q_CABSdock_input.ca_restraints.txt;8H8Q_CABSdock_input.peptide.fasta;8H8Q_CABSdock_input.receptor.pdb,CABS-dock_8h8q.pdb,official CABS top-1 (model_9 where available)
+8R8U,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_8r8u.cif,single official top-1 output
+8UO7,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_8uo7.cif,single official top-1 output
+8UO7,CyclicBoltz1,input.yaml;msa/8uo7_A.csv;command.sh,8uo7_model_0.pdb;confidence_8uo7_model_0.json;plddt_8uo7_model_0.npz,model_0
+8UTL,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_8utl.cif,single official top-1 output
+8UTL,CyclicBoltz1,input.yaml;msa/8utl_A.csv;command.sh,8utl_model_0.pdb;confidence_8utl_model_0.json;plddt_8utl_model_0.npz,model_0
+8UUI,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_8uui.cif,single official top-1 output
+8UUI,HighFold1,8UUI_HF1_args.txt;8UUI_HF1_input.fasta;command.sh,8uui_HF1_relaxed_rank_001_alphafold2_multimer_v3_model_4_seed_000.pdb;8uui_HF1_scores_rank_001_alphafold2_multimer_v3_model_4_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+8UUI,HighFold2,8UUI_HF2_input.fasta;8UUI_HF2_input.a3m;command.sh,8UUI_relaxed_rank_001_alphafold2_multimer_v3_model_1_seed_000.pdb;8UUI_scores_rank_001_alphafold2_multimer_v3_model_1_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+8UUI,HighFold3,8UUI_HF3_args.txt;8UUI_HF3_input.json;command.sh,8uui_model.cif;ranking_scores.csv,single official top-1 output
+8UUI,CyclicBoltz1,input.yaml;msa/8uui_B.a3m;command.sh,8uui_model_0.pdb;confidence_8uui_model_0.json;plddt_8uui_model_0.npz,model_0
+8UUI,CABS-dock,8UUI_CABSdock_input.command.sh;8UUI_CABSdock_input.ca_restraints.txt;8UUI_CABSdock_input.peptide.fasta;8UUI_CABSdock_input.receptor.pdb,CABS-dock_8uui.pdb,official CABS top-1 (model_9 where available)
+8X8L,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_8x8l.cif,single official top-1 output
+8X8L,HighFold1,8X8L_HF1_args.txt;8X8L_HF1_input.fasta;command.sh,8x8l_HF1_relaxed_rank_001_alphafold2_multimer_v3_model_1_seed_000.pdb;8x8l_HF1_scores_rank_001_alphafold2_multimer_v3_model_1_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+8X8L,HighFold2,8X8L_HF2_input.fasta;8X8L_HF2_input.a3m;command.sh,8X8L_unrelaxed_rank_001_alphafold2_multimer_v3_model_4_seed_000.pdb;8X8L_scores_rank_001_alphafold2_multimer_v3_model_4_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+8X8L,HighFold3,8X8L_HF3_args.txt;8X8L_HF3_input.json;command.sh,8x8l_model.cif;ranking_scores.csv,single official top-1 output
+8X8L,CyclicBoltz1,input.yaml;msa/8x8l_R.a3m;command.sh,8x8l_model_0.pdb;confidence_8x8l_model_0.json;plddt_8x8l_model_0.npz,model_0
+8X8L,CABS-dock,8X8L_CABSdock_input.command.sh;8X8L_CABSdock_input.ca_restraints.txt;8X8L_CABSdock_input.peptide.fasta;8X8L_CABSdock_input.receptor.pdb,CABS-dock_8x8l.pdb,official CABS top-1 (model_9 where available)
+8X8N,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_8x8n.cif,single official top-1 output
+8X8N,HighFold2,8X8N_HF2_input.fasta;8X8N_HF2_input.a3m;command.sh,8X8N_unrelaxed_rank_001_alphafold2_multimer_v3_model_1_seed_000.pdb;8X8N_scores_rank_001_alphafold2_multimer_v3_model_1_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+8X8N,HighFold3,8X8N_HF3_args.txt;8X8N_HF3_input.json;command.sh,8x8n_confidences.json;8x8n_model.cif;8x8n_summary_confidences.json;ranking_scores.csv,single official top-1 output
+8X8N,CyclicBoltz1,input.yaml;msa/8x8n_R.csv;command.sh,8x8n_model_0.pdb;confidence_8x8n_model_0.json;plddt_8x8n_model_0.npz,model_0
+8XPF,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_8xpf.cif,single official top-1 output
+8XPF,CyclicBoltz1,input.yaml;msa/8xpf_A.a3m;command.sh,8xpf_model_0.pdb;confidence_8xpf_model_0.json;plddt_8xpf_model_0.npz,model_0
+8XZF,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_8xzf.cif,single official top-1 output
+8XZF,HighFold3,8XZF_HF3_args.txt;8XZF_HF3_input.json;command.sh,8xzf_confidences.json;8xzf_model.cif;8xzf_summary_confidences.json;ranking_scores.csv,single official top-1 output
+8XZF,CyclicBoltz1,input.yaml;msa/8xzf_R.a3m;command.sh,8xzf_model_0.pdb;confidence_8xzf_model_0.json;plddt_8xzf_model_0.npz,model_0
+8XZH,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_8xzh.cif,single official top-1 output
+8XZH,HighFold1,8XZH_HF1_args.txt;8XZH_HF1_input.fasta;command.sh,8xzh_HF1_relaxed_rank_001_alphafold2_multimer_v3_model_4_seed_000.pdb;8xzh_HF1_scores_rank_001_alphafold2_multimer_v3_model_4_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+8XZH,HighFold2,8XZH_HF2_input.fasta;8XZH_HF2_input.a3m;command.sh,8XZH_unrelaxed_rank_001_alphafold2_multimer_v3_model_1_seed_000.pdb;8XZH_scores_rank_001_alphafold2_multimer_v3_model_1_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+8XZH,HighFold3,8XZH_HF3_args.txt;8XZH_HF3_input.json;command.sh,8xzh_model.cif;ranking_scores.csv,single official top-1 output
+8XZH,CyclicBoltz1,input.yaml;msa/8xzh_R.a3m;command.sh,8xzh_model_0.pdb;confidence_8xzh_model_0.json;plddt_8xzh_model_0.npz,model_0
+8XZH,CABS-dock,8XZH_CABSdock_input.command.sh;8XZH_CABSdock_input.ca_restraints.txt;8XZH_CABSdock_input.peptide.fasta;8XZH_CABSdock_input.receptor.pdb,CABS-dock_8xzh.pdb,official CABS top-1 (model_9 where available)
+8XZJ,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_8xzj.cif,single official top-1 output
+8XZJ,HighFold3,8XZJ_HF3_args.txt;8XZJ_HF3_input.json;command.sh,8xzj_confidences.json;8xzj_model.cif;8xzj_summary_confidences.json;ranking_scores.csv,single official top-1 output
+8XZJ,CyclicBoltz1,input.yaml;msa/8xzj_R.a3m;command.sh,8xzj_model_0.pdb;confidence_8xzj_model_0.json;plddt_8xzj_model_0.npz,model_0
+8YTD,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_8ytd.cif,single official top-1 output
+8YTD,CyclicBoltz1,input.yaml;msa/8ytd_A.csv;command.sh,8ytd_model_0.pdb;confidence_8ytd_model_0.json;plddt_8ytd_model_0.npz,model_0
+8YTE,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_8yte.cif,single official top-1 output
+8YTE,CyclicBoltz1,input.yaml;msa/8yte_A.a3m;command.sh,8yte_model_0.pdb;confidence_8yte_model_0.json;plddt_8yte_model_0.npz,model_0
+9CDT,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_9cdt.cif,single official top-1 output
+9CDT,HighFold1,9CDT_HF1_args.txt;9CDT_HF1_input.fasta;command.sh,9cdt_HF1_relaxed_rank_001_alphafold2_multimer_v3_model_1_seed_000.pdb;9cdt_HF1_scores_rank_001_alphafold2_multimer_v3_model_1_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+9CDT,HighFold2,9CDT_HF2_input.fasta;9CDT_HF2_input.a3m;command.sh,9CDT_relaxed_rank_001_alphafold2_multimer_v3_model_2_seed_000.pdb;9CDT_scores_rank_001_alphafold2_multimer_v3_model_2_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+9CDT,HighFold3,9CDT_HF3_input.json;9CDT_HF3_args.txt;command.sh,9cdt_confidences.json;9cdt_model.cif;9cdt_summary_confidences.json;ranking_scores.csv,single official top-1 output
+9CDT,AfCycDesign,9CDT_AfCycDesign_input.args.txt;9CDT_AfCycDesign_input.fasta;9CDT_AfCycDesign_input.pdb;command.sh,9cdt_AfCycDesign.pdb,single official top-1 output
+9CDT,CyclicBoltz1,input.yaml;msa/9cdt_A.a3m;command.sh,9cdt_model_0.pdb;confidence_9cdt_model_0.json;plddt_9cdt_model_0.npz,model_0
+9CDT,CABS-dock,9CDT_CABSdock_input.command.sh;9CDT_CABSdock_input.ca_restraints.txt;9CDT_CABSdock_input.peptide.fasta;9CDT_CABSdock_input.receptor.pdb,CABS-dock_9cdt.pdb,official CABS top-1 (model_9 where available)
+9CDU,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_9cdu.cif,single official top-1 output
+9CDU,HighFold1,9CDU_HF1_args.txt;9CDU_HF1_input.fasta;command.sh,9cdu_HF1_relaxed_rank_001_alphafold2_multimer_v3_model_4_seed_000.pdb;9cdu_HF1_scores_rank_001_alphafold2_multimer_v3_model_4_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+9CDU,HighFold2,9CDU_HF2_input.fasta;9CDU_HF2_input.a3m;command.sh,9CDU_unrelaxed_rank_001_alphafold2_multimer_v3_model_1_seed_000.pdb;9CDU_scores_rank_001_alphafold2_multimer_v3_model_1_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+9CDU,HighFold3,9CDU_HF3_input.json;9CDU_HF3_args.txt;command.sh,9cdu_confidences.json;9cdu_model.cif;9cdu_summary_confidences.json;ranking_scores.csv,single official top-1 output
+9CDU,AfCycDesign,9CDU_AfCycDesign_input.args.txt;9CDU_AfCycDesign_input.fasta;9CDU_AfCycDesign_input.pdb;command.sh,9cdu_AfCycDesign.pdb,single official top-1 output
+9CDU,CyclicBoltz1,input.yaml;msa/9cdu_A.a3m;command.sh,9cdu_model_0.pdb;confidence_9cdu_model_0.json;plddt_9cdu_model_0.npz,model_0
+9CDU,CABS-dock,9CDU_CABSdock_input.command.sh;9CDU_CABSdock_input.ca_restraints.txt;9CDU_CABSdock_input.peptide.fasta;9CDU_CABSdock_input.receptor.pdb,CABS-dock_9cdu.pdb,official CABS top-1 (model_9 where available)
+9CDZ,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_9cdz.cif,single official top-1 output
+9CDZ,HighFold1,9CDZ_HF1_args.txt;9CDZ_HF1_input.fasta;command.sh,9cdz_HF1_relaxed_rank_001_alphafold2_multimer_v3_model_1_seed_000.pdb;9cdz_HF1_scores_rank_001_alphafold2_multimer_v3_model_1_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+9CDZ,HighFold2,9CDZ_HF2_input.fasta;9CDZ_HF2_input.a3m;command.sh,9CDZ_relaxed_rank_001_alphafold2_multimer_v3_model_1_seed_000.pdb;9CDZ_scores_rank_001_alphafold2_multimer_v3_model_1_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+9CDZ,HighFold3,9CDZ_HF3_input.json;9CDZ_HF3_args.txt;command.sh,9cdz_confidences.json;9cdz_model.cif;9cdz_summary_confidences.json;ranking_scores.csv,single official top-1 output
+9CDZ,AfCycDesign,9CDZ_AfCycDesign_input.args.txt;9CDZ_AfCycDesign_input.fasta;9CDZ_AfCycDesign_input.pdb;command.sh,9cdz_AfCycDesign.pdb,single official top-1 output
+9CDZ,CyclicBoltz1,input.yaml;msa/9cdz_A.a3m;command.sh,9cdz_model_0.pdb;confidence_9cdz_model_0.json;plddt_9cdz_model_0.npz,model_0
+9CDZ,CABS-dock,9CDZ_CABSdock_input.command.sh;9CDZ_CABSdock_input.ca_restraints.txt;9CDZ_CABSdock_input.peptide.fasta;9CDZ_CABSdock_input.receptor.pdb,CABS-dock_9cdz.pdb,official CABS top-1 (model_9 where available)
+9DZH,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_9dzh.cif,single official top-1 output
+9DZH,HighFold1,9DZH_HF1_args.txt;9DZH_HF1_input.fasta;command.sh,9dzh_HF1_relaxed_rank_001_alphafold2_multimer_v3_model_1_seed_000.pdb;9dzh_HF1_scores_rank_001_alphafold2_multimer_v3_model_1_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+9DZH,HighFold2,9DZH_HF2_input.fasta;9DZH_HF2_input.a3m;command.sh,9DZH_unrelaxed_rank_001_alphafold2_multimer_v3_model_3_seed_000.pdb;9DZH_scores_rank_001_alphafold2_multimer_v3_model_3_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+9DZH,HighFold3,9DZH_HF3_args.txt;9DZH_HF3_input.json;command.sh,9dzh_model.cif;ranking_scores.csv,single official top-1 output
+9DZH,CyclicBoltz1,input.yaml;msa/9dzh_A.csv;msa/9dzh_B.csv;command.sh,9dzh_model_0.pdb;confidence_9dzh_model_0.json;plddt_9dzh_model_0.npz,model_0
+9DZH,CABS-dock,9DZH_CABSdock_input.command.sh;9DZH_CABSdock_input.ca_restraints.txt;9DZH_CABSdock_input.peptide.fasta;9DZH_CABSdock_input.receptor.pdb,CABS-dock_9dzh.pdb,official CABS top-1 (model_9 where available)
+9F6H,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_9f6h.cif,single official top-1 output
+9F6H,HighFold1,9F6H_HF1_args.txt;9F6H_HF1_input.fasta;command.sh,9f6h_HF1_relaxed_rank_001_alphafold2_multimer_v3_model_5_seed_000.pdb;9f6h_HF1_scores_rank_001_alphafold2_multimer_v3_model_5_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+9F6H,HighFold2,9F6H_HF2_input.fasta;9F6H_HF2_input.a3m;command.sh,9F6H_relaxed_rank_001_alphafold2_multimer_v3_model_1_seed_000.pdb;9F6H_scores_rank_001_alphafold2_multimer_v3_model_1_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+9F6H,HighFold3,9F6H_HF3_args.txt;9F6H_HF3_input.json;command.sh,9f6h_model.cif;ranking_scores.csv,single official top-1 output
+9F6H,CyclicBoltz1,input.yaml;msa/9f6h_B.csv;msa/9f6h_C.csv;command.sh,9f6h_model_0.pdb;confidence_9f6h_model_0.json;plddt_9f6h_model_0.npz,model_0
+9F6H,CABS-dock,9F6H_CABSdock_input.command.sh;9F6H_CABSdock_input.ca_restraints.txt;9F6H_CABSdock_input.peptide.fasta;9F6H_CABSdock_input.receptor.pdb,CABS-dock_9f6h.pdb,official CABS top-1 (model_9 where available)
+9FVU,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_9fvu.cif,single official top-1 output
+9FVU,HighFold1,9FVU_HF1_args.txt;9FVU_HF1_input.fasta;command.sh,9fvu_HF1_relaxed_rank_001_alphafold2_multimer_v3_model_1_seed_000.pdb;9fvu_HF1_scores_rank_001_alphafold2_multimer_v3_model_1_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+9FVU,HighFold2,9FVU_HF2_input.fasta;9FVU_HF2_input.a3m;command.sh,9FVU_unrelaxed_rank_001_alphafold2_multimer_v3_model_5_seed_000.pdb;9FVU_scores_rank_001_alphafold2_multimer_v3_model_5_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+9FVU,HighFold3,9FVU_HF3_args.txt;9FVU_HF3_input.json;command.sh,9fvu_model.cif;ranking_scores.csv,single official top-1 output
+9FVU,CyclicBoltz1,input.yaml;msa/9fvu_A.a3m;command.sh,9fvu_model_0.pdb;confidence_9fvu_model_0.json;plddt_9fvu_model_0.npz,model_0
+9FVV,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_9fvv.cif,single official top-1 output
+9FVV,HighFold1,9FVV_HF1_args.txt;9FVV_HF1_input.fasta;command.sh,9fvv_HF1_relaxed_rank_001_alphafold2_multimer_v3_model_5_seed_000.pdb;9fvv_HF1_scores_rank_001_alphafold2_multimer_v3_model_5_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+9FVV,HighFold2,9FVV_HF2_input.fasta;9FVV_HF2_input.a3m;command.sh,9FVV_unrelaxed_rank_001_alphafold2_multimer_v3_model_4_seed_000.pdb;9FVV_scores_rank_001_alphafold2_multimer_v3_model_4_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+9FVV,HighFold3,9FVV_HF3_args.txt;9FVV_HF3_input.json;command.sh,9fvv_model.cif;ranking_scores.csv,single official top-1 output
+9FVV,CyclicBoltz1,input.yaml;msa/9fvv_A.a3m;command.sh,9fvv_model_0.pdb;confidence_9fvv_model_0.json;plddt_9fvv_model_0.npz,model_0
+9FVX,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_9fvx.cif,single official top-1 output
+9FVX,HighFold1,9FVX_HF1_args.txt;9FVX_HF1_input.fasta;command.sh,9fvx_HF1_relaxed_rank_001_alphafold2_multimer_v3_model_5_seed_000.pdb;9fvx_HF1_scores_rank_001_alphafold2_multimer_v3_model_5_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+9FVX,HighFold2,9FVX_HF2_input.fasta;9FVX_HF2_input.a3m;command.sh,9FVX_unrelaxed_rank_001_alphafold2_multimer_v3_model_5_seed_000.pdb;9FVX_scores_rank_001_alphafold2_multimer_v3_model_5_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+9FVX,HighFold3,9FVX_HF3_args.txt;9FVX_HF3_input.json;command.sh,9fvx_model.cif;ranking_scores.csv,single official top-1 output
+9FVX,CyclicBoltz1,input.yaml;msa/9fvx_A.a3m;command.sh,9fvx_model_0.pdb;confidence_9fvx_model_0.json;plddt_9fvx_model_0.npz,model_0
+9FVX,CABS-dock,9FVX_CABSdock_input.command.sh;9FVX_CABSdock_input.ca_restraints.txt;9FVX_CABSdock_input.peptide.fasta;9FVX_CABSdock_input.receptor.pdb,CABS-dock_9fvx.pdb,official CABS top-1 (model_9 where available)
+9FVY,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_9fvy.cif,single official top-1 output
+9FVY,HighFold3,9FVY_HF3_args.txt;9FVY_HF3_input.json;command.sh,9fvy_confidences.json;9fvy_model.cif;9fvy_summary_confidences.json;ranking_scores.csv,single official top-1 output
+9FVY,CyclicBoltz1,input.yaml;msa/9fvy_A.a3m;command.sh,9fvy_model_0.pdb;confidence_9fvy_model_0.json;plddt_9fvy_model_0.npz,model_0
+9FVZ,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_9fvz.cif,single official top-1 output
+9FVZ,HighFold1,9FVZ_HF1_args.txt;9FVZ_HF1_input.fasta;command.sh,9fvz_HF1_relaxed_rank_001_alphafold2_multimer_v3_model_2_seed_000.pdb;9fvz_HF1_scores_rank_001_alphafold2_multimer_v3_model_2_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+9FVZ,HighFold2,9FVZ_HF2_input.fasta;9FVZ_HF2_input.a3m;command.sh,9FVZ_unrelaxed_rank_001_alphafold2_multimer_v3_model_4_seed_000.pdb;9FVZ_scores_rank_001_alphafold2_multimer_v3_model_4_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+9FVZ,HighFold3,9FVZ_HF3_args.txt;9FVZ_HF3_input.json;command.sh,9fvz_model.cif;ranking_scores.csv,single official top-1 output
+9FVZ,CyclicBoltz1,input.yaml;msa/9fvz_A.a3m;command.sh,9fvz_model_0.pdb;confidence_9fvz_model_0.json;plddt_9fvz_model_0.npz,model_0
+9FVZ,CABS-dock,9FVZ_CABSdock_input.command.sh;9FVZ_CABSdock_input.ca_restraints.txt;9FVZ_CABSdock_input.peptide.fasta;9FVZ_CABSdock_input.receptor.pdb,CABS-dock_9fvz.pdb,official CABS top-1 (model_9 where available)
+9FW0,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_9fw0.cif,single official top-1 output
+9FW0,HighFold1,9FW0_HF1_args.txt;9FW0_HF1_input.fasta;command.sh,9fw0_HF1_relaxed_rank_001_alphafold2_multimer_v3_model_3_seed_000.pdb;9fw0_HF1_scores_rank_001_alphafold2_multimer_v3_model_3_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+9FW0,HighFold2,9FW0_HF2_input.fasta;9FW0_HF2_input.a3m;command.sh,9FW0_unrelaxed_rank_001_alphafold2_multimer_v3_model_4_seed_000.pdb;9FW0_scores_rank_001_alphafold2_multimer_v3_model_4_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+9FW0,HighFold3,9FW0_HF3_args.txt;9FW0_HF3_input.json;command.sh,9fw0_model.cif;ranking_scores.csv,single official top-1 output
+9FW0,CyclicBoltz1,input.yaml;msa/9fw0_A.a3m;command.sh,9fw0_model_0.pdb;confidence_9fw0_model_0.json;plddt_9fw0_model_0.npz,model_0
+9FW0,CABS-dock,9FW0_CABSdock_input.command.sh;9FW0_CABSdock_input.ca_restraints.txt;9FW0_CABSdock_input.peptide.fasta;9FW0_CABSdock_input.receptor.pdb,CABS-dock_9fw0.pdb,official CABS top-1 (model_9 where available)
+9GRM,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_9grm.cif,single official top-1 output
+9GRM,HighFold1,9GRM_HF1_args.txt;9GRM_HF1_input.fasta;command.sh,9grm_HF1_relaxed_rank_001_alphafold2_multimer_v3_model_1_seed_000.pdb;9grm_HF1_scores_rank_001_alphafold2_multimer_v3_model_1_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+9GRM,HighFold2,9GRM_HF2_input.fasta;9GRM_HF2_input.a3m;command.sh,9GRM_relaxed_rank_001_alphafold2_multimer_v3_model_5_seed_000.pdb;9GRM_scores_rank_001_alphafold2_multimer_v3_model_5_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+9GRM,HighFold3,9GRM_HF3_args.txt;9GRM_HF3_input.json;command.sh,9grm_model.cif;ranking_scores.csv,single official top-1 output
+9GRM,CyclicBoltz1,input.yaml;msa/9grm_A.a3m;command.sh,9grm_model_0.pdb;confidence_9grm_model_0.json;plddt_9grm_model_0.npz,model_0
+9GRM,CABS-dock,9GRM_CABSdock_input.command.sh;9GRM_CABSdock_input.ca_restraints.txt;9GRM_CABSdock_input.peptide.fasta;9GRM_CABSdock_input.receptor.pdb,CABS-dock_9grm.pdb,official CABS top-1 (model_9 where available)
+9HGC,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_9hgc.cif,single official top-1 output
+9HGC,HighFold1,9HGC_HF1_args.txt;9HGC_HF1_input.fasta;command.sh,9hgc_HF1_relaxed_rank_001_alphafold2_multimer_v3_model_1_seed_000.pdb;9hgc_HF1_scores_rank_001_alphafold2_multimer_v3_model_1_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+9HGC,HighFold2,9HGC_HF2_input.fasta;9HGC_HF2_input.a3m;command.sh,9HGC_relaxed_rank_001_alphafold2_multimer_v3_model_1_seed_000.pdb;9HGC_scores_rank_001_alphafold2_multimer_v3_model_1_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+9HGC,HighFold3,9HGC_HF3_input.json;9HGC_HF3_args.txt;command.sh,9hgc_confidences.json;9hgc_model.cif;9hgc_summary_confidences.json;ranking_scores.csv,single official top-1 output
+9HGC,AfCycDesign,9HGC_AfCycDesign_input.args.txt;9HGC_AfCycDesign_input.fasta;9HGC_AfCycDesign_input.pdb;command.sh,9hgc_AfCycDesign.pdb,single official top-1 output
+9HGC,CyclicBoltz1,input.yaml;msa/9hgc_A.a3m;command.sh,9hgc_model_0.pdb;confidence_9hgc_model_0.json;plddt_9hgc_model_0.npz,model_0
+9HGC,CABS-dock,9HGC_CABSdock_input.command.sh;9HGC_CABSdock_input.ca_restraints.txt;9HGC_CABSdock_input.peptide.fasta;9HGC_CABSdock_input.receptor.pdb,CABS-dock_9hgc.pdb,official CABS top-1 (model_9 where available)
+9HGD,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_9hgd.cif,single official top-1 output
+9HGD,HighFold1,9HGD_HF1_args.txt;9HGD_HF1_input.fasta;command.sh,9hgd_HF1_relaxed_rank_001_alphafold2_multimer_v3_model_1_seed_000.pdb;9hgd_HF1_scores_rank_001_alphafold2_multimer_v3_model_1_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+9HGD,HighFold2,9HGD_HF2_input.fasta;9HGD_HF2_input.a3m;command.sh,9HGD_relaxed_rank_001_alphafold2_multimer_v3_model_1_seed_000.pdb;9HGD_scores_rank_001_alphafold2_multimer_v3_model_1_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+9HGD,HighFold3,9HGD_HF3_input.json;9HGD_HF3_args.txt;command.sh,9hgd_confidences.json;9hgd_model.cif;9hgd_summary_confidences.json;ranking_scores.csv,single official top-1 output
+9HGD,AfCycDesign,9HGD_AfCycDesign_input.args.txt;9HGD_AfCycDesign_input.fasta;9HGD_AfCycDesign_input.pdb;command.sh,9hgd_AfCycDesign.pdb,single official top-1 output
+9HGD,CyclicBoltz1,input.yaml;msa/9hgd_A.a3m;command.sh,9hgd_model_0.pdb;confidence_9hgd_model_0.json;plddt_9hgd_model_0.npz,model_0
+9HGD,CABS-dock,9HGD_CABSdock_input.command.sh;9HGD_CABSdock_input.ca_restraints.txt;9HGD_CABSdock_input.peptide.fasta;9HGD_CABSdock_input.receptor.pdb,CABS-dock_9hgd.pdb,official CABS top-1 (model_9 where available)
+9HNZ,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_9hnz.cif,single official top-1 output
+9HNZ,HighFold3,9HNZ_HF3_args.txt;9HNZ_HF3_input.json;command.sh,9hnz_confidences.json;9hnz_model.cif;9hnz_summary_confidences.json;ranking_scores.csv,single official top-1 output
+9HNZ,CyclicBoltz1,input.yaml;msa/9hnz_A.csv;command.sh,9hnz_model_0.pdb;confidence_9hnz_model_0.json;plddt_9hnz_model_0.npz,model_0
+9HO0,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_9ho0.cif,single official top-1 output
+9HO0,HighFold3,9HO0_HF3_args.txt;9HO0_HF3_input.json;command.sh,9ho0_confidences.json;9ho0_model.cif;9ho0_summary_confidences.json;ranking_scores.csv,single official top-1 output
+9HO0,CyclicBoltz1,input.yaml;msa/9ho0_A.csv;command.sh,9ho0_model_0.pdb;confidence_9ho0_model_0.json;plddt_9ho0_model_0.npz,model_0
+9HO1,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_9ho1.cif,single official top-1 output
+9HO1,HighFold3,9HO1_HF3_args.txt;9HO1_HF3_input.json;command.sh,9ho1_confidences.json;9ho1_model.cif;9ho1_summary_confidences.json;ranking_scores.csv,single official top-1 output
+9HO1,CyclicBoltz1,input.yaml;msa/9ho1_A.a3m;command.sh,9ho1_model_0.pdb;confidence_9ho1_model_0.json;plddt_9ho1_model_0.npz,model_0
+9HO2,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_9ho2.cif,single official top-1 output
+9HO2,HighFold1,9HO2_HF1_args.txt;9HO2_HF1_input.fasta;command.sh,9ho2_HF1_relaxed_rank_001_alphafold2_multimer_v3_model_2_seed_000.pdb;9ho2_HF1_scores_rank_001_alphafold2_multimer_v3_model_2_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+9HO2,HighFold2,9HO2_HF2_input.fasta;9HO2_HF2_input.a3m;command.sh,9HO2_unrelaxed_rank_001_alphafold2_multimer_v3_model_4_seed_000.pdb;9HO2_scores_rank_001_alphafold2_multimer_v3_model_4_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+9HO2,HighFold3,9HO2_HF3_args.txt;9HO2_HF3_input.json;command.sh,9ho2_model.cif;ranking_scores.csv,single official top-1 output
+9HO2,CyclicBoltz1,input.yaml;msa/9ho2_A.a3m;command.sh,9ho2_model_0.pdb;confidence_9ho2_model_0.json;plddt_9ho2_model_0.npz,model_0
+9HO2,CABS-dock,9HO2_CABSdock_input.command.sh;9HO2_CABSdock_input.ca_restraints.txt;9HO2_CABSdock_input.peptide.fasta;9HO2_CABSdock_input.receptor.pdb,CABS-dock_9ho2.pdb,official CABS top-1 (model_9 where available)
+9HO3,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_9ho3.cif,single official top-1 output
+9HO3,HighFold1,9HO3_HF1_args.txt;9HO3_HF1_input.fasta;command.sh,9ho3_HF1_relaxed_rank_001_alphafold2_multimer_v3_model_3_seed_000.pdb;9ho3_HF1_scores_rank_001_alphafold2_multimer_v3_model_3_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+9HO3,HighFold2,9HO3_HF2_input.fasta;9HO3_HF2_input.a3m;command.sh,9HO3_unrelaxed_rank_001_alphafold2_multimer_v3_model_4_seed_000.pdb;9HO3_scores_rank_001_alphafold2_multimer_v3_model_4_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+9HO3,HighFold3,9HO3_HF3_args.txt;9HO3_HF3_input.json;command.sh,9ho3_model.cif;ranking_scores.csv,single official top-1 output
+9HO3,CyclicBoltz1,input.yaml;msa/9ho3_A.a3m;command.sh,9ho3_model_0.pdb;confidence_9ho3_model_0.json;plddt_9ho3_model_0.npz,model_0
+9KDF,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_9kdf.cif,single official top-1 output
+9KDF,CyclicBoltz1,input.yaml;msa/9kdf_R.a3m;command.sh,9kdf_model_0.pdb;confidence_9kdf_model_0.json;plddt_9kdf_model_0.npz,model_0
+9KFI,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_9kfi.cif,single official top-1 output
+9KFI,HighFold1,9KFI_HF1_args.txt;9KFI_HF1_input.fasta;command.sh,9kfi_HF1_relaxed_rank_001_alphafold2_multimer_v3_model_3_seed_000.pdb;9kfi_HF1_scores_rank_001_alphafold2_multimer_v3_model_3_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+9KFI,HighFold2,9KFI_HF2_input.fasta;9KFI_HF2_input.a3m;command.sh,9KFI_unrelaxed_rank_001_alphafold2_multimer_v3_model_4_seed_000.pdb;9KFI_scores_rank_001_alphafold2_multimer_v3_model_4_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+9KFI,HighFold3,9KFI_HF3_args.txt;9KFI_HF3_input.json;command.sh,9kfi_model.cif;ranking_scores.csv,single official top-1 output
+9KFI,CyclicBoltz1,input.yaml;msa/9kfi_B.csv;msa/9kfi_C.csv;command.sh,9kfi_model_0.pdb;confidence_9kfi_model_0.json;plddt_9kfi_model_0.npz,model_0
+9KFK,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_9kfk.cif,single official top-1 output
+9KFK,HighFold1,9KFK_HF1_args.txt;9KFK_HF1_input.fasta;command.sh,9kfk_HF1_relaxed_rank_001_alphafold2_multimer_v3_model_4_seed_000.pdb;9kfk_HF1_scores_rank_001_alphafold2_multimer_v3_model_4_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+9KFK,HighFold2,9KFK_HF2_input.fasta;9KFK_HF2_input.a3m;command.sh,9KFK_unrelaxed_rank_001_alphafold2_multimer_v3_model_3_seed_000.pdb;9KFK_scores_rank_001_alphafold2_multimer_v3_model_3_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+9KFK,HighFold3,9KFK_HF3_args.txt;9KFK_HF3_input.json;command.sh,9kfk_model.cif;ranking_scores.csv,single official top-1 output
+9KFK,CyclicBoltz1,input.yaml;msa/9kfk_B.csv;msa/9kfk_R.csv;command.sh,9kfk_model_0.pdb;confidence_9kfk_model_0.json;plddt_9kfk_model_0.npz,model_0
+9LN7,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_9ln7.cif,single official top-1 output
+9LN7,HighFold1,9LN7_HF1_args.txt;9LN7_HF1_input.fasta;command.sh,9ln7_HF1_relaxed_rank_001_alphafold2_multimer_v3_model_1_seed_000.pdb;9ln7_HF1_scores_rank_001_alphafold2_multimer_v3_model_1_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+9LN7,HighFold2,9LN7_HF2_input.fasta;9LN7_HF2_input.a3m;command.sh,9LN7_unrelaxed_rank_001_alphafold2_multimer_v3_model_5_seed_000.pdb;9LN7_scores_rank_001_alphafold2_multimer_v3_model_5_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+9LN7,HighFold3,9LN7_HF3_args.txt;9LN7_HF3_input.json;command.sh,9ln7_confidences.json;9ln7_model.cif;9ln7_summary_confidences.json;ranking_scores.csv,single official top-1 output
+9LN7,CyclicBoltz1,input.yaml;msa/9ln7_A.a3m;command.sh,9ln7_model_0.pdb;confidence_9ln7_model_0.json;plddt_9ln7_model_0.npz,model_0
+9LN7,CABS-dock,9LN7_CABSdock_input.command.sh;9LN7_CABSdock_input.ca_restraints.txt;9LN7_CABSdock_input.peptide.fasta;9LN7_CABSdock_input.receptor.pdb,CABS-dock_9ln7.pdb,official CABS top-1 (model_9 where available)
+9PHD,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_9phd.cif,single official top-1 output
+9PHD,HighFold3,9PHD_HF3_args.txt;9PHD_HF3_input.json;command.sh,9phd_confidences.json;9phd_model.cif;9phd_summary_confidences.json;ranking_scores.csv,single official top-1 output
+9PHD,CyclicBoltz1,input.yaml;msa/9phd_C.csv;msa/9phd_D.csv;command.sh,9phd_model_0.pdb;confidence_9phd_model_0.json;plddt_9phd_model_0.npz,model_0
+9PHQ,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_9phq.cif,single official top-1 output
+9PHQ,HighFold1,9PHQ_HF1_args.txt;9PHQ_HF1_input.fasta;command.sh,9phq_HF1_relaxed_rank_001_alphafold2_multimer_v3_model_5_seed_000.pdb;9phq_HF1_scores_rank_001_alphafold2_multimer_v3_model_5_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+9PHQ,HighFold2,9PHQ_HF2_input.fasta;9PHQ_HF2_input.a3m;command.sh,9PHQ_relaxed_rank_001_alphafold2_multimer_v3_model_4_seed_000.pdb;9PHQ_scores_rank_001_alphafold2_multimer_v3_model_4_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+9PHQ,HighFold3,9PHQ_HF3_args.txt;9PHQ_HF3_input.json;command.sh,9phq_model.cif;ranking_scores.csv,single official top-1 output
+9PHQ,AfCycDesign,9PHQ_AfCycDesign_input.args.txt;9PHQ_AfCycDesign_input.fasta;9PHQ_AfCycDesign_input.pdb;command.sh,9phq_AfCycDesign.pdb,single official top-1 output
+9PHQ,CyclicBoltz1,input.yaml;msa/9phq_B.a3m;command.sh,9phq_model_0.pdb;confidence_9phq_model_0.json;plddt_9phq_model_0.npz,model_0
+9PHQ,CABS-dock,9PHQ_CABSdock_input.command.sh;9PHQ_CABSdock_input.ca_restraints.txt;9PHQ_CABSdock_input.peptide.fasta;9PHQ_CABSdock_input.receptor.pdb,CABS-dock_9phq.pdb,official CABS top-1 (model_9 where available)
+9PHS,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_9phs.cif,single official top-1 output
+9PHS,HighFold2,9PHS_HF2_input.fasta;9PHS_HF2_input.a3m;command.sh,9PHS_unrelaxed_rank_001_alphafold2_multimer_v3_model_2_seed_000.pdb;9PHS_scores_rank_001_alphafold2_multimer_v3_model_2_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+9PHS,HighFold3,9PHS_HF3_input.json;9PHS_HF3_args.txt;command.sh,9phs_confidences.json;9phs_model.cif;9phs_summary_confidences.json;ranking_scores.csv,single official top-1 output
+9PHS,CyclicBoltz1,input.yaml;msa/9phs_A.csv;msa/9phs_B.csv;command.sh,9phs_model_0.pdb;confidence_9phs_model_0.json;plddt_9phs_model_0.npz,model_0
+9PHT,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_9pht.cif,single official top-1 output
+9PHT,HighFold2,9PHT_HF2_input.fasta;9PHT_HF2_input.a3m;command.sh,9PHT_unrelaxed_rank_001_alphafold2_multimer_v3_model_2_seed_000.pdb;9PHT_scores_rank_001_alphafold2_multimer_v3_model_2_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+9PHT,HighFold3,9PHT_HF3_input.json;9PHT_HF3_args.txt;command.sh,9pht_confidences.json;9pht_model.cif;9pht_summary_confidences.json;ranking_scores.csv,single official top-1 output
+9PHT,CyclicBoltz1,input.yaml;msa/9pht_A.csv;msa/9pht_B.csv;command.sh,9pht_model_0.pdb;confidence_9pht_model_0.json;plddt_9pht_model_0.npz,model_0
+8R8U,CyclicBoltz1,input.yaml;command.sh;custom_ccd/build_8RT.py;custom_ccd/manifest_8RT_ccd.json;custom_ccd/CCD_NOTES.md,8r8u_model_0.pdb;confidence_8r8u_model_0.json;plddt_8r8u_model_0.npz,official model_0 output available; topology QC FAIL (CAP-SG 3.341 A)
+9DZJ,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_9dzj.cif,single official top-1 output
+9DZJ,HighFold1,9DZJ_HF1_args.txt;9DZJ_HF1_input.fasta;command.sh,9dzj_HF1_relaxed_rank_001_alphafold2_multimer_v3_model_3_seed_000.pdb;9dzj_HF1_scores_rank_001_alphafold2_multimer_v3_model_3_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+9DZJ,HighFold2,9DZJ_HF2_input.a3m;9DZJ_HF2_input.fasta;command.sh,9DZJ_unrelaxed_rank_001_alphafold2_multimer_v3_model_2_seed_000.pdb;9DZJ_scores_rank_001_alphafold2_multimer_v3_model_2_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+9DZJ,HighFold3,9DZJ_HF3_args.txt;9DZJ_HF3_input.json;command.sh,9dzj_confidences.json;9dzj_model.cif;9dzj_summary_confidences.json;ranking_scores.csv,single official top-1 output
+9DZJ,CyclicBoltz1,input.yaml;msa/9dzj_A.csv;msa/9dzj_B.csv;command.sh,9dzj_model_0.pdb;confidence_9dzj_model_0.json;plddt_9dzj_model_0.npz,model_0
+9DZJ,CABS-dock,9DZJ_CABSdock_input.ca_restraints.txt;9DZJ_CABSdock_input.command.sh;9DZJ_CABSdock_input.peptide.fasta;9DZJ_CABSdock_input.receptor.pdb,CABS-dock_9dzj.pdb,official CABS top-1 (model_9 where available)
+7QVM,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_7qvm.cif,single official top-1 output
+7QVM,HighFold3,7QVM_HF3_args.txt;7QVM_HF3_input.json;command.sh,7qvm_confidences.json;7qvm_model.cif;7qvm_summary_confidences.json;ranking_scores.csv,single official top-1 output
+7QVM,CyclicBoltz1,input.yaml;msa/7qvm_R.csv;command.sh,7qvm_model_0.pdb;confidence_7qvm_model_0.json;plddt_7qvm_model_0.npz,model_0
+8RE5,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_8re5.cif,single official top-1 output
+8RE5,HighFold1,8RE5_HF1_args.txt;8RE5_HF1_input.fasta;command.sh,8re5_HF1_relaxed_rank_001_alphafold2_multimer_v3_model_2_seed_000.pdb;8re5_HF1_scores_rank_001_alphafold2_multimer_v3_model_2_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+8RE5,HighFold2,8RE5_HF2_input.a3m;8RE5_HF2_input.fasta;command.sh,8RE5_unrelaxed_rank_001_alphafold2_multimer_v3_model_4_seed_000.pdb;8RE5_scores_rank_001_alphafold2_multimer_v3_model_4_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+8RE5,HighFold3,8RE5_HF3_args.txt;8RE5_HF3_input.json;command.sh,8re5_confidences.json;8re5_model.cif;8re5_summary_confidences.json;ranking_scores.csv,single official top-1 output
+8RE5,CyclicBoltz1,input.yaml;msa/8re5_A.csv;command.sh,8re5_model_0.pdb;confidence_8re5_model_0.json;plddt_8re5_model_0.npz,model_0
+8RE5,CABS-dock,8RE5_CABSdock_input.ca_restraints.txt;8RE5_CABSdock_input.command.sh;8RE5_CABSdock_input.peptide.fasta;8RE5_CABSdock_input.receptor.pdb,CABS-dock_8re5.pdb,official CABS top-1 (model_9 where available)
+8RE6,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_8re6.cif,single official top-1 output
+8RE6,HighFold1,8RE6_HF1_args.txt;8RE6_HF1_input.fasta;command.sh,8re6_HF1_relaxed_rank_001_alphafold2_multimer_v3_model_2_seed_000.pdb;8re6_HF1_scores_rank_001_alphafold2_multimer_v3_model_2_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+8RE6,HighFold2,8RE6_HF2_input.a3m;8RE6_HF2_input.fasta;command.sh,8RE6_unrelaxed_rank_001_alphafold2_multimer_v3_model_5_seed_000.pdb;8RE6_scores_rank_001_alphafold2_multimer_v3_model_5_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+8RE6,HighFold3,8RE6_HF3_args.txt;8RE6_HF3_input.json;command.sh,8re6_confidences.json;8re6_model.cif;8re6_summary_confidences.json;ranking_scores.csv,single official top-1 output
+8RE6,CyclicBoltz1,input.yaml;msa/8re6_A.csv;command.sh,8re6_model_0.pdb;confidence_8re6_model_0.json;plddt_8re6_model_0.npz,model_0
+8RE6,CABS-dock,8RE6_CABSdock_input.ca_restraints.txt;8RE6_CABSdock_input.command.sh;8RE6_CABSdock_input.peptide.fasta;8RE6_CABSdock_input.receptor.pdb,CABS-dock_8re6.pdb,official CABS top-1 (model_9 where available)
+8RE8,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_8re8.cif,single official top-1 output
+8RE8,HighFold1,8RE8_HF1_args.txt;8RE8_HF1_input.fasta;command.sh,8re8_HF1_relaxed_rank_001_alphafold2_multimer_v3_model_1_seed_000.pdb;8re8_HF1_scores_rank_001_alphafold2_multimer_v3_model_1_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+8RE8,HighFold2,8RE8_HF2_input.a3m;8RE8_HF2_input.fasta;command.sh,8RE8_unrelaxed_rank_001_alphafold2_multimer_v3_model_3_seed_000.pdb;8RE8_scores_rank_001_alphafold2_multimer_v3_model_3_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+8RE8,HighFold3,8RE8_HF3_args.txt;8RE8_HF3_input.json;command.sh,8re8_confidences.json;8re8_model.cif;8re8_summary_confidences.json;ranking_scores.csv,single official top-1 output
+8RE8,CyclicBoltz1,input.yaml;msa/8re8_A.csv;command.sh,8re8_model_0.pdb;confidence_8re8_model_0.json;plddt_8re8_model_0.npz,model_0
+8RE8,CABS-dock,8RE8_CABSdock_input.ca_restraints.txt;8RE8_CABSdock_input.command.sh;8RE8_CABSdock_input.peptide.fasta;8RE8_CABSdock_input.receptor.pdb,CABS-dock_8re8.pdb,official CABS top-1 (model_9 where available)
+8RE9,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_8re9.cif,single official top-1 output
+8RE9,HighFold1,8RE9_HF1_args.txt;8RE9_HF1_input.fasta;command.sh,8re9_HF1_relaxed_rank_001_alphafold2_multimer_v3_model_2_seed_000.pdb;8re9_HF1_scores_rank_001_alphafold2_multimer_v3_model_2_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+8RE9,HighFold2,8RE9_HF2_input.a3m;8RE9_HF2_input.fasta;command.sh,8RE9_unrelaxed_rank_001_alphafold2_multimer_v3_model_4_seed_000.pdb;8RE9_scores_rank_001_alphafold2_multimer_v3_model_4_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+8RE9,HighFold3,8RE9_HF3_args.txt;8RE9_HF3_input.json;command.sh,8re9_confidences.json;8re9_model.cif;8re9_summary_confidences.json;ranking_scores.csv,single official top-1 output
+8RE9,CyclicBoltz1,input.yaml;msa/8re9_A.csv;command.sh,8re9_model_0.pdb;confidence_8re9_model_0.json;plddt_8re9_model_0.npz,model_0
+8RE9,CABS-dock,8RE9_CABSdock_input.ca_restraints.txt;8RE9_CABSdock_input.command.sh;8RE9_CABSdock_input.peptide.fasta;8RE9_CABSdock_input.receptor.pdb,CABS-dock_8re9.pdb,official CABS top-1 (model_9 where available)
+8RE7,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_8re7.cif,single official top-1 output
+8RE7,HighFold1,8RE7_HF1_args.txt;8RE7_HF1_input.fasta;command.sh,8re7_HF1_relaxed_rank_001_alphafold2_multimer_v3_model_2_seed_000.pdb;8re7_HF1_scores_rank_001_alphafold2_multimer_v3_model_2_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+8RE7,HighFold2,8RE7_HF2_input.a3m;8RE7_HF2_input.fasta;command.sh,8RE7_unrelaxed_rank_001_alphafold2_multimer_v3_model_5_seed_000.pdb;8RE7_scores_rank_001_alphafold2_multimer_v3_model_5_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+8RE7,HighFold3,8RE7_HF3_args.txt;8RE7_HF3_input.json;command.sh,8re7_confidences.json;8re7_model.cif;8re7_summary_confidences.json;ranking_scores.csv,single official top-1 output
+8RE7,CyclicBoltz1,input.yaml;msa/8re7_A.csv;command.sh,8re7_model_0.pdb;confidence_8re7_model_0.json;plddt_8re7_model_0.npz,model_0
+8RE7,CABS-dock,8RE7_CABSdock_input.ca_restraints.txt;8RE7_CABSdock_input.command.sh;8RE7_CABSdock_input.peptide.fasta;8RE7_CABSdock_input.receptor.pdb,CABS-dock_8re7.pdb,official CABS top-1 (model_9 where available)
+7R1V,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_7r1v.cif,single official top-1 output
+7R1V,CyclicBoltz1,input.yaml;msa/7r1v_A.csv;command.sh,7r1v_model_0.pdb;confidence_7r1v_model_0.json;plddt_7r1v_model_0.npz,model_0
+7YBB,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_7ybb.cif,single official top-1 output
+7YBB,HighFold1,7YBB_HF1_args.txt;7YBB_HF1_input.fasta;command.sh,7ybb_HF1_relaxed_rank_001_alphafold2_multimer_v3_model_2_seed_000.pdb;7ybb_HF1_scores_rank_001_alphafold2_multimer_v3_model_2_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+7YBB,HighFold2,7YBB_HF2_input.a3m;7YBB_HF2_input.fasta;command.sh,7YBB_unrelaxed_rank_001_alphafold2_multimer_v3_model_4_seed_000.pdb;7YBB_scores_rank_001_alphafold2_multimer_v3_model_4_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+7YBB,HighFold3,7YBB_HF3_args.txt;7YBB_HF3_input.json;command.sh,7ybb_confidences.json;7ybb_model.cif;7ybb_summary_confidences.json;ranking_scores.csv,single official top-1 output
+7YBB,CyclicBoltz1,input.yaml;msa/7ybb_A.csv;command.sh,7ybb_model_0.pdb;confidence_7ybb_model_0.json;plddt_7ybb_model_0.npz,model_0
+7YBB,CABS-dock,7YBB_CABSdock_input.ca_restraints.txt;7YBB_CABSdock_input.command.sh;7YBB_CABSdock_input.peptide.fasta;7YBB_CABSdock_input.receptor.pdb,CABS-dock_7ybb.pdb,official CABS top-1 (model_9 where available)
+9B0A,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_9b0a.cif,single official top-1 output
+9B0A,HighFold1,9B0A_HF1_args.txt;9B0A_HF1_input.fasta;command.sh,9b0a_HF1_relaxed_rank_001_alphafold2_multimer_v3_model_2_seed_000.pdb;9b0a_HF1_scores_rank_001_alphafold2_multimer_v3_model_2_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+9B0A,HighFold2,9B0A_HF2_input.a3m;9B0A_HF2_input.fasta;command.sh,9B0A_relaxed_rank_001_alphafold2_multimer_v3_model_2_seed_000.pdb;9B0A_scores_rank_001_alphafold2_multimer_v3_model_2_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+9B0A,HighFold3,9B0A_HF3_args.txt;9B0A_HF3_input.json;command.sh,9b0a_confidences.json;9b0a_model.cif;9b0a_summary_confidences.json;ranking_scores.csv,single official top-1 output
+9B0A,CyclicBoltz1,input.yaml;msa/9b0a_A.csv;command.sh,9b0a_model_0.pdb;confidence_9b0a_model_0.json;plddt_9b0a_model_0.npz,model_0
+9B0A,CABS-dock,9B0A_CABSdock_input.ca_restraints.txt;9B0A_CABSdock_input.command.sh;9B0A_CABSdock_input.peptide.fasta;9B0A_CABSdock_input.receptor.pdb,CABS-dock_9b0a.pdb,official CABS top-1 (model_9 where available)
+8DA0,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_8da0.cif,single official top-1 output
+8DA0,HighFold1,8DA0_HF1_args.txt;8DA0_HF1_input.fasta;command.sh,8da0_HF1_relaxed_rank_001_alphafold2_multimer_v3_model_4_seed_000.pdb;8da0_HF1_scores_rank_001_alphafold2_multimer_v3_model_4_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+8DA0,HighFold2,8DA0_HF2_input.a3m;8DA0_HF2_input.fasta;command.sh,8DA0_unrelaxed_rank_001_alphafold2_multimer_v3_model_4_seed_000.pdb;8DA0_scores_rank_001_alphafold2_multimer_v3_model_4_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+8DA0,HighFold3,8DA0_HF3_args.txt;8DA0_HF3_input.json;command.sh,8da0_confidences.json;8da0_model.cif;8da0_summary_confidences.json;ranking_scores.csv,single official top-1 output
+8DA0,CyclicBoltz1,input.yaml;msa/8da0_C.csv;msa/8da0_D.csv;command.sh,8da0_model_0.pdb;confidence_8da0_model_0.json;plddt_8da0_model_0.npz,model_0
+8DA0,CABS-dock,8DA0_CABSdock_input.ca_restraints.txt;8DA0_CABSdock_input.command.sh;8DA0_CABSdock_input.peptide.fasta;8DA0_CABSdock_input.receptor.pdb,CABS-dock_8da0.pdb,official CABS top-1 (model_9 where available)
+8ZBI,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_8zbi.cif,single official top-1 output
+8ZBI,HighFold1,8ZBI_HF1_args.txt;8ZBI_HF1_input.fasta;command.sh,8zbi_HF1_relaxed_rank_001_alphafold2_multimer_v3_model_3_seed_000.pdb;8zbi_HF1_scores_rank_001_alphafold2_multimer_v3_model_3_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+8ZBI,HighFold2,8ZBI_HF2_input.a3m;8ZBI_HF2_input.fasta;command.sh,8ZBI_unrelaxed_rank_001_alphafold2_multimer_v3_model_3_seed_000.pdb;8ZBI_scores_rank_001_alphafold2_multimer_v3_model_3_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+8ZBI,HighFold3,8ZBI_HF3_args.txt;8ZBI_HF3_input.json;command.sh,8zbi_confidences.json;8zbi_model.cif;8zbi_summary_confidences.json;ranking_scores.csv,single official top-1 output
+8ZBI,CyclicBoltz1,input.yaml;msa/8zbi_D.csv;command.sh,8zbi_model_0.pdb;confidence_8zbi_model_0.json;plddt_8zbi_model_0.npz,model_0
+8ZBI,CABS-dock,8ZBI_CABSdock_input.ca_restraints.txt;8ZBI_CABSdock_input.command.sh;8ZBI_CABSdock_input.peptide.fasta;8ZBI_CABSdock_input.receptor.pdb,CABS-dock_8zbi.pdb,official CABS top-1 (model_9 where available)
+7WIC,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_7wic.cif,single official top-1 output
+7WIC,HighFold1,7WIC_HF1_args.txt;7WIC_HF1_input.fasta;command.sh,7wic_HF1_relaxed_rank_001_alphafold2_multimer_v3_model_1_seed_000.pdb;7wic_HF1_scores_rank_001_alphafold2_multimer_v3_model_1_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+7WIC,HighFold2,7WIC_HF2_input.a3m;7WIC_HF2_input.fasta;command.sh,7WIC_unrelaxed_rank_001_alphafold2_multimer_v3_model_1_seed_000.pdb;7WIC_scores_rank_001_alphafold2_multimer_v3_model_1_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+7WIC,HighFold3,7WIC_HF3_args.txt;7WIC_HF3_input.json;command.sh,7wic_confidences.json;7wic_model.cif;7wic_summary_confidences.json;ranking_scores.csv,single official top-1 output
+7WIC,CyclicBoltz1,input.yaml;msa/7wic_R.csv;command.sh,7wic_model_0.pdb;confidence_7wic_model_0.json;plddt_7wic_model_0.npz,model_0
+7WIC,CABS-dock,7WIC_CABSdock_input.ca_restraints.txt;7WIC_CABSdock_input.command.sh;7WIC_CABSdock_input.peptide.fasta;7WIC_CABSdock_input.receptor.pdb,CABS-dock_7wic.pdb,official CABS top-1 (model_9 where available)
+8IBO,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_8ibo.cif,single official top-1 output
+8IBO,CyclicBoltz1,input.yaml;msa/8ibo_A.csv;command.sh,8ibo_model_0.pdb;confidence_8ibo_model_0.json;plddt_8ibo_model_0.npz,model_0
+8GHO,AF3-SMI,af3_smi_input.json;command.sh,AF3-SMI_8gho.cif,single official top-1 output
+8GHO,HighFold1,8GHO_HF1_args.txt;8GHO_HF1_input.fasta;command.sh,8gho_HF1_relaxed_rank_001_alphafold2_multimer_v3_model_2_seed_000.pdb;8gho_HF1_scores_rank_001_alphafold2_multimer_v3_model_2_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+8GHO,HighFold2,8GHO_HF2_input.a3m;8GHO_HF2_input.fasta;command.sh,8GHO_unrelaxed_rank_001_alphafold2_multimer_v3_model_5_seed_000.pdb;8GHO_scores_rank_001_alphafold2_multimer_v3_model_5_seed_000.json,relaxed rank-001; fallback unrelaxed rank-001
+8GHO,HighFold3,8GHO_HF3_args.txt;8GHO_HF3_input.json;command.sh,8gho_confidences.json;8gho_model.cif;8gho_summary_confidences.json;ranking_scores.csv,single official top-1 output
+8GHO,CyclicBoltz1,input.yaml;msa/8gho_A.csv;msa/8gho_B.csv;command.sh,8gho_model_0.pdb;confidence_8gho_model_0.json;plddt_8gho_model_0.npz,model_0
+8GHO,CABS-dock,8GHO_CABSdock_input.ca_restraints.txt;8GHO_CABSdock_input.command.sh;8GHO_CABSdock_input.peptide.fasta;8GHO_CABSdock_input.receptor.pdb,CABS-dock_8gho.pdb,official CABS top-1 (model_9 where available)

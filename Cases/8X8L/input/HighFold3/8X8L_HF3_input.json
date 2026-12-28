@@ -1,0 +1,22 @@
+{
+  "name": "8x8l",
+  "modelSeeds": [
+    1
+  ],
+  "sequences": [
+    {
+      "protein": {
+        "id": "Z",
+        "sequence": "CRNFFWKTFSSC"
+      }
+    },
+    {
+      "protein": {
+        "id": "A",
+        "sequence": "LVPVLYLLVCAAGLGGNTLVIYVVLRFAKMKTVTNIYILNLAVADVLYMLGLPFLATQNAASFWPFGPVLCRLVMTLDGVNQFTSVFCLTVMSVDRYLAVVHPLSSARWRRPRVAKLASAAAWVLSLCMSLPLLVFADVQEGGTCNASWPEPVGLWGAVFIIYTAVLGFFAPLLVICLCYLLIVVKVRAAGVRVRRSERKVTRMVLVLVLVFAGCWLPFFTVNIVNLAVALPQEPASAGLYFFVVILSYANSCANPVLYGFLSDNFRQSFQK"
+      }
+    }
+  ],
+  "dialect": "alphafold3",
+  "version": 1
+}

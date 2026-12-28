@@ -1,0 +1,22 @@
+{
+  "name": "8gal",
+  "modelSeeds": [
+    1
+  ],
+  "sequences": [
+    {
+      "protein": {
+        "id": "Z",
+        "sequence": "KPVPIIACNRKTGKCRRI"
+      }
+    },
+    {
+      "protein": {
+        "id": "A",
+        "sequence": "VTGDTDQPIHIESDQQSLDMQGNVVTFTGNVIVTQGTIKINADKVVVTRPGGEQGKEVIDGYGKPATFYQMQDNGKPVEGHASQMHYELAKDFVVLTGNAYLQQVDSNIKGDKITYLVKEQKMQAFSD"
+      }
+    }
+  ],
+  "dialect": "alphafold3",
+  "version": 1
+}

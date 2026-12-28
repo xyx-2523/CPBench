@@ -1,0 +1,26 @@
+version: 1
+sequences:
+- protein:
+    id: A
+    sequence: TSNAVLTFIYFVVCIIGLCGNTLVIYVILRYAKMKTITNIYILNLAIADELFMLGLPFLAMQVALVHWPFGKAICRVVMTVDGINQFTSIFCLTVMSIDRYLAVVHPIKSAKWRRPRTAKMITMAVWGVSLLVILPIMIYAGLRSNQWGRSSCTINWPWYTGFIIYTFILGFLVPLTIICLCYLFIIIKVKSSGIRVGSSKRKKSEKKVTRMVSIVVAVFIFCWLPFYIFNVSSVSMAISPTPALKGMFDFVVVLTYANSCANPILYAFLSDNFKKSFQNV
+    msa: msa/7xau_A.csv
+- protein:
+    id: F
+    sequence: FCFWKTC
+    msa: empty
+    cyclic: true
+    modifications:
+    - position: 1
+      ccd: DPN
+    - position: 4
+      ccd: DTR
+constraints:
+- bond:
+    atom1:
+    - F
+    - 2
+    - SG
+    atom2:
+    - F
+    - 7
+    - SG

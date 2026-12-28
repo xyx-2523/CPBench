@@ -1,0 +1,43 @@
+{
+  "component": "8RT",
+  "description": "N-chloroacetyl-D-Tyr1 residue with CAC/CAP/OAC cap atoms",
+  "base_component": "DTY",
+  "added_atoms": [
+    [
+      "CAC",
+      "C"
+    ],
+    [
+      "CAP",
+      "C"
+    ],
+    [
+      "OAC",
+      "O"
+    ]
+  ],
+  "added_bonds": [
+    [
+      "N",
+      "CAC"
+    ],
+    [
+      "CAC",
+      "CAP"
+    ],
+    [
+      "CAC",
+      "OAC"
+    ]
+  ],
+  "external_bond": [
+    "B",
+    1,
+    "CAP",
+    "B",
+    12,
+    "SG"
+  ],
+  "ccd_before_sha256": "aa168b68d14c0dd50e7ba4e4f89cb95c4a004b58cb2367f82c9f368414a9a069",
+  "ccd_after_sha256": "ccd56a287e14cdd2162437711987325db54d40c326642deed9decd3b32cbd259"
+}

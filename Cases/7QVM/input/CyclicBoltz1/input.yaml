@@ -1,0 +1,33 @@
+version: 1
+sequences:
+- protein:
+    id: R
+    sequence: NEALARVEVAVLCLILLLALSGNACVLLALRSRLFFFMKHLSIADLVVAVFQVLPQLLWDITFRFYGPDLLCRLVKYLQVVGMFASTYLLLLMSLDRCLAICQPRRTYRLAVLATWLGCLVASAPQVHIFSLREVFDCWAVFIQPWGPKAYITWITLAVYIVPVIVLATCYGLISFKIWQNKIRTVKMTFIIVLAFIVCWTPFFFVQMWSVWDANAPKEASAFIIVMLLASLNSCCNPWIYMLFTGHLFH
+    msa: msa/7qvm_R.csv
+- protein:
+    id: L
+    sequence: CYIQNCPLG
+    msa: empty
+    cyclic: true
+- ligand:
+    id: X
+    ccd: NH2
+constraints:
+- bond:
+    atom1:
+    - L
+    - 1
+    - SG
+    atom2:
+    - L
+    - 6
+    - SG
+- bond:
+    atom1:
+    - L
+    - 9
+    - C
+    atom2:
+    - X
+    - 1
+    - N

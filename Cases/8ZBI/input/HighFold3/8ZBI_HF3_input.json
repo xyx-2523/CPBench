@@ -1,0 +1,22 @@
+{
+  "name": "8zbi",
+  "modelSeeds": [
+    1
+  ],
+  "sequences": [
+    {
+      "protein": {
+        "id": "Z",
+        "sequence": "CKNFFWKTFTSC"
+      }
+    },
+    {
+      "protein": {
+        "id": "D",
+        "sequence": "AVSGVLIPLVYLVVCVVGLLGNSLVIYVVLRHTASPSVTNVYILNLALADELFMLGLPFLAAQNALSYWPFGSLMCRLVMAVDGINQFTSIFCLTVMSVDRYLAVVHPTRSARWRTAPVARTVSAAVWVASAVVVLPVVVFSGVPRGMSTCHMQWPEPAAAWRAGFIIYTAALGFFGPLLVICLCYLLIVVKVRSAGRRVWARRRRSERRVTRMVVAVVALFVLCWMPFYVLNIVNVVCPLPEEPAFFGLYFLVVALPYANSCANPILYGFLSYRFKQGFR"
+      }
+    }
+  ],
+  "dialect": "alphafold3",
+  "version": 1
+}

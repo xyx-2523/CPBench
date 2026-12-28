@@ -1,0 +1,33 @@
+version: 1
+sequences:
+- protein:
+    id: A
+    sequence: VSFPASVQLHTAVEMHHWCIPFSVDGQPAPSLRWLFNGSVLNETSFIFTEFLEPAANETVRHGCLRLNQPTHVNNGNYTLLAANPFGQASASIMAAFM
+    msa: msa/8yte_A.a3m
+- protein:
+    id: B
+    sequence: GFFLYPHGFYGIVC
+    msa: empty
+    cyclic: true
+- ligand:
+    id: X
+    ccd: GM1
+constraints:
+- bond:
+    atom1:
+    - B
+    - 1
+    - CA
+    atom2:
+    - B
+    - 14
+    - SG
+- bond:
+    atom1:
+    - B
+    - 14
+    - C
+    atom2:
+    - X
+    - 1
+    - N2

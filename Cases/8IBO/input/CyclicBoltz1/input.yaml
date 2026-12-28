@@ -1,0 +1,24 @@
+version: 1
+sequences:
+- protein:
+    id: A
+    sequence: MFERFTDRARRVVVLAQEEARMLNHNYIGTEHILLGLIHEGEGVAAKSLESLGISLEGVRSQVEEIIGQGQQAPSGHIPFTPRAKKVLELSLREALQLGHNYIGTEHILLGLIREGEGVAAQVLVKLGAELTRVRQQVIQLL
+    msa: msa/8ibo_A.csv
+- protein:
+    id: C
+    sequence: GLRRLFADQLVGRRNI
+    msa: empty
+    cyclic: true
+    modifications:
+    - position: 16
+      ccd: ILM
+constraints:
+- bond:
+    atom1:
+    - C
+    - 1
+    - N
+    atom2:
+    - C
+    - 8
+    - CG

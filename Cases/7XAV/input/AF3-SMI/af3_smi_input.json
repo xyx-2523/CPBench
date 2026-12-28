@@ -1,0 +1,22 @@
+{
+  "name": "7xav",
+  "modelSeeds": [
+    1
+  ],
+  "sequences": [
+    {
+      "protein": {
+        "id": "A",
+        "sequence": "SNAVLTFIYFVVCIIGLCGNTLVIYVILRYAKMKTITNIYILNLAIADELFMLGLPFLAMQVALVHWPFGKAICRVVMTVDGINQFTSIFCLTVMSIDRYLAVVHPIKSAKWRRPRTAKMITMAVWGVSLLVILPIMIYAGLRSNQWGRSSCTINWPWYTGFIIYTFILGFLVPLTIICLCYLFIIIKVKSSGIRVGSSKRKKSEKKVTRMVSIVVAVFIFCWLPFYIFNVSSVSMAISPTPALKGMFDFVVVLTYANSCANPILYAFLSDNFKKSFQNV"
+      }
+    },
+    {
+      "ligand": {
+        "id": "Z",
+        "smiles": "CC(C)[C@@H]1NC(=O)[C@H](CCCCN)NC(=O)[C@@H](CC2CNC3CCCCC23)NC(=O)[C@H](Cc2ccc(O)cc2)NC(=O)[C@@H](N)CSSC[C@@H](C=O)NC1=O"
+      }
+    }
+  ],
+  "dialect": "alphafold3",
+  "version": 1
+}

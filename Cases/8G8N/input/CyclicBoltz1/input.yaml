@@ -1,0 +1,21 @@
+version: 1
+sequences:
+- protein:
+    id: H
+    sequence: QVQLVQSGAEVKKPGSSVKVSCKASGYTFTNYFMNWVRQAPGQGLEWMGRVDPEQGRADYAEKFKKRVTITADKSTSTAYMELSSLRSEDTAVYYCARRAMDNYGFAYWGQGTLVTVSSASTKGPSVFPLAPSGTAALGCLVKDYFPEPVTVSWNSGALTSGVHTFPAVLQSSGLYSLSSVVTVPSSSLGTQTYICNVNHKPSNTKVDKKVEPK
+    msa: msa/8g8n_H.a3m
+- protein:
+    id: P
+    sequence: CPGKGLPSC
+    msa: empty
+    cyclic: true
+constraints:
+- bond:
+    atom1:
+    - P
+    - 1
+    - SG
+    atom2:
+    - P
+    - 9
+    - SG

@@ -1,0 +1,8 @@
+model,covered_cases,coverage_policy
+AF3-SMI,86,official top-1 output available
+HighFold1,53,official top-1 output available
+HighFold2,60,official top-1 output available
+HighFold3,73,official top-1 output available
+AfCycDesign,6,official top-1 output available
+CyclicBoltz1,86,official top-1 output available; 8R8U thioether geometry fails topology QC
+CABS-dock,49,official top-1 output available

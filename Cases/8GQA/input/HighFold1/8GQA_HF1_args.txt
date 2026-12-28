@@ -1,0 +1,1 @@
+--templates --amber --num-models 5 --model-type alphafold2_multimer_v3 --disulfide-bond-pairs 1 7

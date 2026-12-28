@@ -1,0 +1,33 @@
+version: 1
+sequences:
+- protein:
+    id: A
+    sequence: GXXGPVPSRARVYTDVNTHRPREYWDYESHVVEWGNQDDYQLVRKLGRGKYSEVFEAINITNNEKVVVKILKPVKKKKIKREIKILENLRGGPNIITLADIVKDPVSRTPALVFEHVNNTDFKQLYQTLTDYDIRFYMYEILKALDYCHSMGIMHRDVKPHNVMIDHEHRKLRLIDWGLAEFYHPGQEYNVRVASRYFKGPELLVDYQMYDYSLDMWSLGCMLASMIFRKEPFFHGHDNYDQLVRIAKVLGTEDLYDYIDKYNIELDPRFNDILGRHSRKRWERFVHSENQHLVSPEALDFLDKLLRYDHQSRLTAREAMEHPYFYTVVK
+    msa: msa/7qux_A.csv
+- protein:
+    id: D
+    sequence: CRLYGFKW
+    msa: empty
+    cyclic: true
+- ligand:
+    id: X
+    ccd: OUT
+constraints:
+- bond:
+    atom1:
+    - D
+    - 1
+    - SG
+    atom2:
+    - D
+    - 8
+    - CD1
+- bond:
+    atom1:
+    - D
+    - 1
+    - N
+    atom2:
+    - X
+    - 1
+    - C

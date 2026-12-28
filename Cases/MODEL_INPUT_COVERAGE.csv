@@ -1,0 +1,8 @@
+﻿model,inputs_prepared,benchmark_cases,compatibility_basis
+AF3-SMI,86,86,All cyclization and residue chemistries supported through SMILES/CCD
+HighFold1,53,86,"Standard disulfide chemistry; noncanonical residues, terminal modifications and other covalent linkages excluded"
+HighFold2,60,86,Standard disulfide chemistry; terminal modifications and other covalent linkages excluded
+HighFold3,73,86,"Disulfide chemistry, including N-terminal capped peptides; other covalent linkages excluded"
+AfCycDesign,6,86,Standard head-to-tail chemistry only
+CyclicBoltz1,86,86,All benchmark chemistries supported through explicit bond constraints and CCD/capping chemistry
+CABS-dock,49,86,"Standard disulfide peptides of length 5–20 residues; terminal modifications, noncanonical residues and other covalent linkages excluded"

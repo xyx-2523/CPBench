@@ -1,0 +1,22 @@
+{
+  "name": "8g8n",
+  "modelSeeds": [
+    1
+  ],
+  "sequences": [
+    {
+      "protein": {
+        "id": "Z",
+        "sequence": "CPGKGLPSC"
+      }
+    },
+    {
+      "protein": {
+        "id": "A",
+        "sequence": "QVQLVQSGAEVKKPGSSVKVSCKASGYTFTNYFMNWVRQAPGQGLEWMGRVDPEQGRADYAEKFKKRVTITADKSTSTAYMELSSLRSEDTAVYYCARRAMDNYGFAYWGQGTLVTVSSASTKGPSVFPLAPSGTAALGCLVKDYFPEPVTVSWNSGALTSGVHTFPAVLQSSGLYSLSSVVTVPSSSLGTQTYICNVNHKPSNTKVDKKVEPK"
+      }
+    }
+  ],
+  "dialect": "alphafold3",
+  "version": 1
+}

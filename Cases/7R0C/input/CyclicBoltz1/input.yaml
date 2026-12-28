@@ -1,0 +1,33 @@
+version: 1
+sequences:
+- protein:
+    id: A
+    sequence: RDPLLARAELALLSIVFVAVALSNGLVLAALARRGRRGHWAPIHVFIGHLCLADLAVALFQVLPQLAWKATDRFRGPDALCRAVKYLQMVGMYASSYMILAMTLDRHRAICRPMLANRPVLVAWAFSLLLSLPQLFIFAQRNVTDCWACFAEPWGRRTYVTWIALMVFVAPTLGIAACQVLIFREIHASLVPAAVAKTVRMTLVIVVVYVLCWAPFFLVQLWAAWDPEAPLEGAPFVLLMLLASLNSCTNPWIYASFSSSVSSELRSLLCCEXCXXAXXXLAKD
+    msa: msa/7r0c_A.csv
+- protein:
+    id: B
+    sequence: CYFQNCPRG
+    msa: empty
+    cyclic: true
+- ligand:
+    id: X
+    ccd: NH2
+constraints:
+- bond:
+    atom1:
+    - B
+    - 1
+    - SG
+    atom2:
+    - B
+    - 6
+    - SG
+- bond:
+    atom1:
+    - B
+    - 9
+    - C
+    atom2:
+    - X
+    - 1
+    - N

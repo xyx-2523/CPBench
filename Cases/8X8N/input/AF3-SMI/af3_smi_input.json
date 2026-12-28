@@ -1,0 +1,22 @@
+{
+  "name": "8x8n",
+  "modelSeeds": [
+    1
+  ],
+  "sequences": [
+    {
+      "protein": {
+        "id": "R",
+        "sequence": "VPVLYLLVCAAGLGGNTLVIYVVLRFAKMKTVTNIYILNLAVADVLYMLGLPFLATQNAASFWPFGPVLCRLVMTLDGVNQFTSVFCLTVMSVDRYLAVVHPLSSARWRRPRVAKLASAAAWVLSLCMSLPLLVFADVQEGGTCNASWPEPVGLWGAVFIIYTAVLGFFAPLLVICLCYLLIVVKVRAAGVRVRRSERKVTRMVLVLVLVFAGCWLPFFTVNIVNLAVALPQEPASAGLYFFVVILSYANSCANPVLYGFLSDNFRQSFQ"
+      }
+    },
+    {
+      "ligand": {
+        "id": "Z",
+        "smiles": "C[C@@H](O)[C@@H]1NC(=O)[C@H](CCCCN)NC(=O)[C@@H](CC2CNC3CCCCC23)NC(=O)[C@H](Cc2ccccc2)NC(=O)[C@@H](NC(=O)[C@H](N)CC2CCCCC2)CSSC[C@@H](C(=O)N[C@H](C=O)[C@@H](C)O)NC1=O"
+      }
+    }
+  ],
+  "dialect": "alphafold3",
+  "version": 1
+}

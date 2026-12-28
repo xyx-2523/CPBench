@@ -1,0 +1,22 @@
+{
+  "name": "7qvm",
+  "modelSeeds": [
+    1
+  ],
+  "sequences": [
+    {
+      "protein": {
+        "id": "Z",
+        "sequence": "CYIQNCPLG"
+      }
+    },
+    {
+      "protein": {
+        "id": "R",
+        "sequence": "NEALARVEVAVLCLILLLALSGNACVLLALRSRLFFFMKHLSIADLVVAVFQVLPQLLWDITFRFYGPDLLCRLVKYLQVVGMFASTYLLLLMSLDRCLAICQPRRTYRLAVLATWLGCLVASAPQVHIFSLREVFDCWAVFIQPWGPKAYITWITLAVYIVPVIVLATCYGLISFKIWQNKIRTVKMTFIIVLAFIVCWTPFFFVQMWSVWDANAPKEASAFIIVMLLASLNSCCNPWIYMLFTGHLFH"
+      }
+    }
+  ],
+  "dialect": "alphafold3",
+  "version": 1
+}

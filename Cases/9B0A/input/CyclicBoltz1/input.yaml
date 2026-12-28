@@ -1,0 +1,21 @@
+version: 1
+sequences:
+- protein:
+    id: A
+    sequence: SSSQVQLVESGGGLVQAGGSLRLSCAASGFPVYWNSMYWYRQAPGKEREWVAAITSQGGGTEYADSVKGRFTISRDNAKNTVYLQMNSLKPEDTAVYYCTVGVGVSYRGQGTQVTVSAGR
+    msa: msa/9b0a_A.csv
+- protein:
+    id: D
+    sequence: CGPIPVLDENGLFAPGPC
+    msa: empty
+    cyclic: true
+constraints:
+- bond:
+    atom1:
+    - D
+    - 1
+    - SG
+    atom2:
+    - D
+    - 18
+    - SG

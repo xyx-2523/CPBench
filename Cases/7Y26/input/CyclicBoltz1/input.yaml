@@ -1,0 +1,26 @@
+version: 1
+sequences:
+- protein:
+    id: E
+    sequence: TSNAVLTFIYFVVCIIGLCGNTLVIYVILRYAKMKTITNIYILNLAIADELFMLGLPFLAMQVALVHWPFGKAICRVVMTVDGINQFTSIFCLTVMSIDRYLAVVHPIKSAKWRRPRTAKMITMAVWGVSLLVILPIMIYAGLRSNQWGRSSCTINWGAWYTGFIIYTFILGFLVPLTIICLCYLFIIIKVKSSKKSEKKVTRMVSIVVAVFIFCWLPFYIFNVSSVSMPTPALKGMFDFVVVLTYANSCANPILYAFLSDNFKKSFQNV
+    msa: msa/7y26_E.csv
+- protein:
+    id: C
+    sequence: FCFWKTCT
+    msa: empty
+    cyclic: true
+    modifications:
+    - position: 1
+      ccd: DPN
+    - position: 4
+      ccd: DTR
+constraints:
+- bond:
+    atom1:
+    - C
+    - 2
+    - SG
+    atom2:
+    - C
+    - 7
+    - SG

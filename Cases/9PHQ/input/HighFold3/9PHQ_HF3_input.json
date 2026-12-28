@@ -1,0 +1,22 @@
+{
+  "name": "9phq",
+  "modelSeeds": [
+    1
+  ],
+  "sequences": [
+    {
+      "protein": {
+        "id": "Z",
+        "sequence": "LYEDPLGVAGGMG"
+      }
+    },
+    {
+      "protein": {
+        "id": "A",
+        "sequence": "GLFGAIAGFIEGGWTGMIDGWYGYHHQNEQGSGYAADQKSTQNAINGITNKVNTVIEKMNGKEFNKLEKRMENLNKKVDDGFLDIWTYNAELLVLLENERTLDFHDSNVKNLYEKVKSQLKNNAKEIGNGCFEFYHKCDNECMESVRNGTYDYPKYSEESKLNRE"
+      }
+    }
+  ],
+  "dialect": "alphafold3",
+  "version": 1
+}

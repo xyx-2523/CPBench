@@ -1,0 +1,22 @@
+{
+  "name": "8g2m",
+  "modelSeeds": [
+    1
+  ],
+  "sequences": [
+    {
+      "protein": {
+        "id": "Z",
+        "sequence": "CPFPALELC"
+      }
+    },
+    {
+      "protein": {
+        "id": "A",
+        "sequence": "QVQLVQSGAEVKKPGSSVKVSCKASGYTFTNYFMNWVRQAPGQGLEWMGRVDPEQGRADYAEKFKKRVTITADKSTSTAYMELSSLRSEDTAVYYCARRAMDNYGFAYWGQGTLVTVSSASTKGPSVFPLAPSSKSAGGTAALGCLVKDYFPEPVTVSWNSGALTSGVHTFPAVLQSSGLYSLSSVVTVPSSSLGTQTYICNVNHKPSNTKVDKKVEPKA"
+      }
+    }
+  ],
+  "dialect": "alphafold3",
+  "version": 1
+}

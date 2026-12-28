@@ -1,0 +1,22 @@
+{
+  "name": "9b0a",
+  "modelSeeds": [
+    1
+  ],
+  "sequences": [
+    {
+      "protein": {
+        "id": "Z",
+        "sequence": "CGPIPVLDENGLFAPGPC"
+      }
+    },
+    {
+      "protein": {
+        "id": "A",
+        "sequence": "SSSQVQLVESGGGLVQAGGSLRLSCAASGFPVYWNSMYWYRQAPGKEREWVAAITSQGGGTEYADSVKGRFTISRDNAKNTVYLQMNSLKPEDTAVYYCTVGVGVSYRGQGTQVTVSAGR"
+      }
+    }
+  ],
+  "dialect": "alphafold3",
+  "version": 1
+}

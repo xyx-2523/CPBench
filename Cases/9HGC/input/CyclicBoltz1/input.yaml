@@ -1,0 +1,21 @@
+version: 1
+sequences:
+- protein:
+    id: A
+    sequence: GSMKFQYKEDHPFEYRKKEGEKIRKKYPDRVPVIVEKAPKARVPDLDKRKYLVPSDLTVGQFYFLIRKRIHLRPEDALFFFVNNTIPPTSATMGQLYEDNHEEDYFLYVAYSDESVYGK
+    msa: msa/9hgc_A.a3m
+- protein:
+    id: B
+    sequence: GSEYEEDGWTVLEPD
+    msa: empty
+    cyclic: true
+constraints:
+- bond:
+    atom1:
+    - B
+    - 1
+    - N
+    atom2:
+    - B
+    - 15
+    - C

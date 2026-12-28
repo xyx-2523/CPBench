@@ -1,0 +1,22 @@
+{
+  "name": "7y27",
+  "modelSeeds": [
+    1
+  ],
+  "sequences": [
+    {
+      "protein": {
+        "id": "Z",
+        "sequence": "CKNFFWKTFTSC"
+      }
+    },
+    {
+      "protein": {
+        "id": "A",
+        "sequence": "LTSNAVLTFIYFVVCIIGLCGNTLVIYVILRYAKMKTITNIYILNLAIADELFMLGLPFLAMQVALVHWPFGKAICRVVMTVDGINQFTSIFCLTVMSIDRYLAVVHPIKSAKWRRPRTAKMITMAVWGVSLLVILPIMIYAGLRSNQWGRSSCTINWPGAWYTGFIIYTFILGFLVPLTIICLCYLFIIIKVKSSKSEKKVTRMVSIVVAVFIFCWLPFYIFNVSSVSMAISPTPALKGMFDFVVVLTYANSCANPILYAFLSDNFKKSFQNV"
+      }
+    }
+  ],
+  "dialect": "alphafold3",
+  "version": 1
+}

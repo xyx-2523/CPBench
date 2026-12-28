@@ -1,0 +1,15 @@
+case=9CDT
+model=AfCycDesign
+protocol=binder
+use_multimer=true
+target_pdb=9CDT_AfCycDesign_input.pdb
+AFCYC_TARGET_CHAIN=A
+binder_fasta=9CDT_AfCycDesign_input.fasta
+binder_sequence=PPEIAWLADAVGLKDA
+cyclic_offset_type=2
+num_recycles=3
+seed=0
+benchmark_topology=head-to-tail
+standard_eligible=true
+eligibility=standard_eligible
+reason=

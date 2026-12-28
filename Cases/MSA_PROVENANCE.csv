@@ -1,0 +1,28 @@
+﻿case_id,model,msa_files,status,msa_method
+9DZJ,HighFold2,9DZJ_HF2_input.a3m,ACTUAL_COLABFOLD_MSA,Homolog-expanded ColabFold A3M (localcolabfold 1.6.1; mmseqs2_uniref_env; unpaired_paired); full receptor(s) plus cyclic-peptide query.
+9DZJ,CyclicBoltz1,msa/9dzj_A.csv;msa/9dzj_B.csv,SEED_ONLY_NOT_HOMOLOG_EXPANDED,Query-only receptor MSA; no external homolog search was performed.
+7QVM,CyclicBoltz1,msa/7qvm_R.csv,SEED_ONLY_NOT_HOMOLOG_EXPANDED,Query-only receptor MSA; no external homolog search was performed.
+8RE5,HighFold2,8RE5_HF2_input.a3m,ACTUAL_COLABFOLD_MSA,Homolog-expanded ColabFold A3M (localcolabfold 1.6.1; mmseqs2_uniref_env; unpaired_paired); full receptor(s) plus cyclic-peptide query.
+8RE5,CyclicBoltz1,msa/8re5_A.csv,SEED_ONLY_NOT_HOMOLOG_EXPANDED,Query-only receptor MSA; no external homolog search was performed.
+8RE6,HighFold2,8RE6_HF2_input.a3m,ACTUAL_COLABFOLD_MSA,Homolog-expanded ColabFold A3M (localcolabfold 1.6.1; mmseqs2_uniref_env; unpaired_paired); full receptor(s) plus cyclic-peptide query.
+8RE6,CyclicBoltz1,msa/8re6_A.csv,SEED_ONLY_NOT_HOMOLOG_EXPANDED,Query-only receptor MSA; no external homolog search was performed.
+8RE8,HighFold2,8RE8_HF2_input.a3m,ACTUAL_COLABFOLD_MSA,Homolog-expanded ColabFold A3M (localcolabfold 1.6.1; mmseqs2_uniref_env; unpaired_paired); full receptor(s) plus cyclic-peptide query.
+8RE8,CyclicBoltz1,msa/8re8_A.csv,SEED_ONLY_NOT_HOMOLOG_EXPANDED,Query-only receptor MSA; no external homolog search was performed.
+8RE9,HighFold2,8RE9_HF2_input.a3m,ACTUAL_COLABFOLD_MSA,Homolog-expanded ColabFold A3M (localcolabfold 1.6.1; mmseqs2_uniref_env; unpaired_paired); full receptor(s) plus cyclic-peptide query.
+8RE9,CyclicBoltz1,msa/8re9_A.csv,SEED_ONLY_NOT_HOMOLOG_EXPANDED,Query-only receptor MSA; no external homolog search was performed.
+8RE7,HighFold2,8RE7_HF2_input.a3m,ACTUAL_COLABFOLD_MSA,Homolog-expanded ColabFold A3M (localcolabfold 1.6.1; mmseqs2_uniref_env; unpaired_paired); full receptor(s) plus cyclic-peptide query.
+8RE7,CyclicBoltz1,msa/8re7_A.csv,SEED_ONLY_NOT_HOMOLOG_EXPANDED,Query-only receptor MSA; no external homolog search was performed.
+7R1V,CyclicBoltz1,msa/7r1v_A.csv,SEED_ONLY_NOT_HOMOLOG_EXPANDED,Query-only receptor MSA; no external homolog search was performed.
+7YBB,HighFold2,7YBB_HF2_input.a3m,ACTUAL_COLABFOLD_MSA,Homolog-expanded ColabFold A3M (localcolabfold 1.6.1; mmseqs2_uniref_env; unpaired_paired); full receptor(s) plus cyclic-peptide query.
+7YBB,CyclicBoltz1,msa/7ybb_A.csv,SEED_ONLY_NOT_HOMOLOG_EXPANDED,Query-only receptor MSA; no external homolog search was performed.
+9B0A,HighFold2,9B0A_HF2_input.a3m,ACTUAL_COLABFOLD_MSA,Homolog-expanded ColabFold A3M (localcolabfold 1.6.1; mmseqs2_uniref_env; unpaired_paired); full receptor(s) plus cyclic-peptide query.
+9B0A,CyclicBoltz1,msa/9b0a_A.csv,SEED_ONLY_NOT_HOMOLOG_EXPANDED,Query-only receptor MSA; no external homolog search was performed.
+8DA0,HighFold2,8DA0_HF2_input.a3m,ACTUAL_COLABFOLD_MSA,Homolog-expanded ColabFold A3M (localcolabfold 1.6.1; mmseqs2_uniref_env; unpaired_paired); full receptor(s) plus cyclic-peptide query.
+8DA0,CyclicBoltz1,msa/8da0_C.csv;msa/8da0_D.csv,SEED_ONLY_NOT_HOMOLOG_EXPANDED,Query-only receptor MSA; no external homolog search was performed.
+8ZBI,HighFold2,8ZBI_HF2_input.a3m,ACTUAL_COLABFOLD_MSA,Homolog-expanded ColabFold A3M (localcolabfold 1.6.1; mmseqs2_uniref_env; unpaired_paired); full receptor(s) plus cyclic-peptide query.
+8ZBI,CyclicBoltz1,msa/8zbi_D.csv,SEED_ONLY_NOT_HOMOLOG_EXPANDED,Query-only receptor MSA; no external homolog search was performed.
+7WIC,HighFold2,7WIC_HF2_input.a3m,ACTUAL_COLABFOLD_MSA,Homolog-expanded ColabFold A3M (localcolabfold 1.6.1; mmseqs2_uniref_env; unpaired_paired); full receptor(s) plus cyclic-peptide query.
+7WIC,CyclicBoltz1,msa/7wic_R.csv,SEED_ONLY_NOT_HOMOLOG_EXPANDED,Query-only receptor MSA; no external homolog search was performed.
+8IBO,CyclicBoltz1,msa/8ibo_A.csv,SEED_ONLY_NOT_HOMOLOG_EXPANDED,Query-only receptor MSA; no external homolog search was performed.
+8GHO,HighFold2,8GHO_HF2_input.a3m,ACTUAL_COLABFOLD_MSA,Homolog-expanded ColabFold A3M (localcolabfold 1.6.1; mmseqs2_uniref_env; unpaired_paired); full receptor(s) plus cyclic-peptide query.
+8GHO,CyclicBoltz1,msa/8gho_A.csv;msa/8gho_B.csv,SEED_ONLY_NOT_HOMOLOG_EXPANDED,Query-only receptor MSA; no external homolog search was performed.

@@ -1,0 +1,42 @@
+version: 1
+sequences:
+- protein:
+    id: A
+    sequence: IVGGYTCGANTVPYQVSLNSGYHFCGGSLINSQWVVSAAHCYKSGIQVRLGEDNINVVEGNEQFISASKSIVHPSYNSNTLNNDIMLIKLKSAASLNSRVASISLPTSCASAGTQCLISGWGNTKSSGTSYPDVLKCLKAPILSDSSCKSAYPGQITSNMFCAYGLEGKGDSCQGDSGGPVVCSGKLQGIVSWGSGCQAKNKPGVYTKVCNYVSWIKQTIASN
+    msa: msa/8utl_A.csv
+- protein:
+    id: C
+    sequence: ISKRKYPSDWEEW
+    msa: empty
+    cyclic: true
+    modifications:
+    - position: 3
+      ccd: DPP
+constraints:
+- bond:
+    atom1:
+    - C
+    - 3
+    - NG
+    atom2:
+    - C
+    - 9
+    - CG
+- bond:
+    atom1:
+    - C
+    - 5
+    - NZ
+    atom2:
+    - C
+    - 12
+    - CD
+- bond:
+    atom1:
+    - C
+    - 8
+    - OG
+    atom2:
+    - C
+    - 11
+    - CD

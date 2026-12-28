@@ -1,0 +1,28 @@
+version: 1
+sequences:
+- protein:
+    id: R
+    sequence: NAVLTFIYFVVCIIGLCGNTLVIYVILRYAKMKTITNIYILNLAIADELFMLGLPFLAMQVALVHWPFGKAICRVVMTVDGINQFTSIFCLTVMSIDRYLAVVHPIKSAKWRRPRTAKMITMAVWGVSLLVILPIMIYAGLRSNQWGRSSCTINWPGESGAWYTGFIIYTFILGFLVPLTIICLCYLFIIIKVKSVRLLSGSREKDRNLRKVTRMVSIVVAVFIFCWLPFYIFNVSSVSMAISPTPALKGMFDFVVVLTYANSCANPILYAFLSDNFKKSFQNVL
+    msa: msa/7t11_R.csv
+- protein:
+    id: P
+    sequence: FCFWKTCT
+    msa: empty
+    cyclic: true
+    modifications:
+    - position: 1
+      ccd: DPN
+    - position: 4
+      ccd: DTR
+    - position: 8
+      ccd: THO
+constraints:
+- bond:
+    atom1:
+    - P
+    - 2
+    - SG
+    atom2:
+    - P
+    - 7
+    - SG

@@ -1,0 +1,21 @@
+version: 1
+sequences:
+- protein:
+    id: A
+    sequence: QIPASEQETLVRPKPLLLKLLKSVGAQKDTYTMKEVLFYLGQYIMTKRLYDAAQQHIVYCSNDLLGDLFGVPSFSVKEHRKIYTMIYRNLVVVN
+    msa: msa/9cdz_A.a3m
+- protein:
+    id: B
+    sequence: GLIDGTEGTDFESMWR
+    msa: empty
+    cyclic: true
+constraints:
+- bond:
+    atom1:
+    - B
+    - 1
+    - N
+    atom2:
+    - B
+    - 16
+    - C

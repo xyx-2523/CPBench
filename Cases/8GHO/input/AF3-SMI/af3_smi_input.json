@@ -1,0 +1,28 @@
+{
+  "name": "8gho",
+  "modelSeeds": [
+    1
+  ],
+  "sequences": [
+    {
+      "protein": {
+        "id": "A",
+        "sequence": "EVQLVESGGGLVQPGGSLRLSCAASGFTFSSYWMHWVRQAPGKGLEWIGEIKPSNELTNVHEKFKDRFTISVDKAKNSAYLQMNSLRAEDTAVYYCTRTITTTEGYWFFDVWGQGTLVTVSS"
+      }
+    },
+    {
+      "protein": {
+        "id": "B",
+        "sequence": "SGDIQLTQSPSSLSASVGDRVTITCRASESVDYYGSSLLQWYQQKPGKAPKLLIYAASKLASGVPSRFSGSGSGTDFTLTISSLQPEDFATYYCQQTRKAYTFGQGTKLEIKTGSENLYFQ"
+      }
+    },
+    {
+      "ligand": {
+        "id": "Z",
+        "smiles": "CC[C@H](C)[C@@H](C=O)NC(=O)[C@H](CCCCN)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CC(=O)O)NC(=O)[C@H](CC(C)C)NC(=O)CNC(=O)[C@H](CCC(=O)O)NC(=O)[C@@H]1CSSC[C@H](NC(=O)[C@H](CC(=O)O)NC(=O)CN)C(=O)N[C@@H](CCCNC(=N)N)C(=O)N[C@@H](CO)C(=O)N[C@@H](CO)C(=O)N[C@@H]([C@@H](C)O)C(=O)N1"
+      }
+    }
+  ],
+  "dialect": "alphafold3",
+  "version": 1
+}

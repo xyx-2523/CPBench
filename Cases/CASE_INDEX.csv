@@ -1,0 +1,87 @@
+﻿case_id,cyclization,residue_class,terminal_modification,effective_link,covered_models,input_models
+7QUX,Other covalent,Noncanonical,OUT,1_8,AF3-SMI;CyclicBoltz1,AF3-SMI;CyclicBoltz1
+7R0C,Disulfide,Noncanonical,NH2,1_6,AF3-SMI;HighFold3;CyclicBoltz1,AF3-SMI;HighFold3;CyclicBoltz1
+7R1W,Other covalent,Standard,,1_4/6_8,AF3-SMI;CyclicBoltz1,AF3-SMI;CyclicBoltz1
+7T10,Disulfide,Standard,,3_14,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock
+7T11,Disulfide,Noncanonical,,2_7,AF3-SMI;HighFold3;CyclicBoltz1,AF3-SMI;HighFold3;CyclicBoltz1
+7U6E,Disulfide,Noncanonical,,12_18,AF3-SMI;HighFold3;CyclicBoltz1,AF3-SMI;HighFold3;CyclicBoltz1
+7UCX,Disulfide,Standard,,1_13,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock
+7WJ5,Disulfide,Standard,,1_12,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock
+7XAT,Disulfide,Standard,,1_12,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock
+7XAU,Disulfide,Noncanonical,,2_7,AF3-SMI;HighFold2;HighFold3;CyclicBoltz1,AF3-SMI;HighFold2;HighFold3;CyclicBoltz1
+7XAV,Disulfide,Noncanonical,,1_6,AF3-SMI;HighFold2;HighFold3;CyclicBoltz1,AF3-SMI;HighFold2;HighFold3;CyclicBoltz1
+7XMR,Disulfide,Standard,,3_14,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock
+7XMS,Disulfide,Standard,,1_12,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock
+7XNA,Disulfide,Noncanonical,ACE;NH2,3_8,AF3-SMI;HighFold3;CyclicBoltz1,AF3-SMI;HighFold3;CyclicBoltz1
+7Y24,Disulfide,Noncanonical,,2_7,AF3-SMI;HighFold2;HighFold3;CyclicBoltz1,AF3-SMI;HighFold2;HighFold3;CyclicBoltz1
+7Y26,Disulfide,Noncanonical,,2_7,AF3-SMI;HighFold2;HighFold3;CyclicBoltz1,AF3-SMI;HighFold2;HighFold3;CyclicBoltz1
+7Y27,Disulfide,Standard,,1_12,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock
+7YB8,Disulfide,Standard,,3_12,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock
+7YB9,Disulfide,Standard,,3_12,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock
+7YBC,Disulfide,Standard,,3_12,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock
+8ACK,Other covalent,Standard,,1_9,AF3-SMI;CyclicBoltz1,AF3-SMI;CyclicBoltz1
+8DEU,Disulfide,Standard,,1_9,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock
+8DEV,Other covalent,Noncanonical,RE6,4_10,AF3-SMI;CyclicBoltz1,AF3-SMI;CyclicBoltz1
+8DS7,Disulfide,Standard,,2_10,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock
+8DVL,Disulfide,Standard,,2_13,AF3-SMI;HighFold3;CyclicBoltz1;CABS-dock,AF3-SMI;HighFold3;CyclicBoltz1;CABS-dock
+8G2M,Disulfide,Standard,,1_9,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock
+8G8N,Disulfide,Standard,,1_9,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock
+8GAJ,Disulfide,Standard,,8_15,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock
+8GAK,Disulfide,Standard,,10_17,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock
+8GAL,Disulfide,Standard,,8_15,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock
+8GQA,Disulfide,Standard,,2_8,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock
+8H8Q,Disulfide,Standard,,3_14,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock
+8R8U,Other covalent,Noncanonical,,1_12,AF3-SMI;CyclicBoltz1,AF3-SMI;CyclicBoltz1
+8UO7,Other covalent,Standard,,3_9/8_11/5_12,AF3-SMI;CyclicBoltz1,AF3-SMI;CyclicBoltz1
+8UTL,Other covalent,Noncanonical,,3_9/8_11/5_12,AF3-SMI;CyclicBoltz1,AF3-SMI;CyclicBoltz1
+8UUI,Disulfide,Standard,,4_13,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock
+8X8L,Disulfide,Standard,,1_12,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock
+8X8N,Disulfide,Noncanonical,,2_7,AF3-SMI;HighFold2;HighFold3;CyclicBoltz1,AF3-SMI;HighFold2;HighFold3;CyclicBoltz1
+8XPF,Other covalent,Standard,,1_8,AF3-SMI;CyclicBoltz1,AF3-SMI;CyclicBoltz1
+8XZF,Disulfide,Noncanonical,,1_6,AF3-SMI;HighFold3;CyclicBoltz1,AF3-SMI;HighFold3;CyclicBoltz1
+8XZH,Disulfide,Standard,,1_6,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock
+8XZJ,Disulfide,Noncanonical,,1_6,AF3-SMI;HighFold3;CyclicBoltz1,AF3-SMI;HighFold3;CyclicBoltz1
+8YTD,Other covalent,Noncanonical,GM1,1_14,AF3-SMI;CyclicBoltz1,AF3-SMI;CyclicBoltz1
+8YTE,Other covalent,Noncanonical,GM1,1_14,AF3-SMI;CyclicBoltz1,AF3-SMI;CyclicBoltz1
+9CDT,Head-to-tail,Standard,,1_16,AF3-SMI;HighFold1;HighFold2;HighFold3;AfCycDesign;CyclicBoltz1;CABS-dock,AF3-SMI;HighFold1;HighFold2;HighFold3;AfCycDesign;CyclicBoltz1;CABS-dock
+9CDU,Head-to-tail,Standard,,1_14,AF3-SMI;HighFold1;HighFold2;HighFold3;AfCycDesign;CyclicBoltz1;CABS-dock,AF3-SMI;HighFold1;HighFold2;HighFold3;AfCycDesign;CyclicBoltz1;CABS-dock
+9CDZ,Head-to-tail,Standard,,1_16,AF3-SMI;HighFold1;HighFold2;HighFold3;AfCycDesign;CyclicBoltz1;CABS-dock,AF3-SMI;HighFold1;HighFold2;HighFold3;AfCycDesign;CyclicBoltz1;CABS-dock
+9DZH,Disulfide,Standard,,1_17,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock
+9F6H,Disulfide,Standard,,2_12/5_11,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock
+9FVU,Disulfide,Noncanonical,C-terminal aldehyde; SCN is Fe-bound,3_12,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1
+9FVV,Disulfide,Noncanonical,C-terminal aldehyde; SCN is Mn-bound,4_13,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1
+9FVX,Disulfide,Standard,,3_12,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock
+9FVY,Disulfide,Noncanonical,,3_12,AF3-SMI;HighFold3;CyclicBoltz1,AF3-SMI;HighFold3;CyclicBoltz1
+9FVZ,Disulfide,Standard,,3_12,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock
+9FW0,Disulfide,Standard,,3_12,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock
+9GRM,Disulfide,Standard,,4_13,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock
+9HGC,Head-to-tail,Standard,,1_15,AF3-SMI;HighFold1;HighFold2;HighFold3;AfCycDesign;CyclicBoltz1;CABS-dock,AF3-SMI;HighFold1;HighFold2;HighFold3;AfCycDesign;CyclicBoltz1;CABS-dock
+9HGD,Head-to-tail,Standard,,1_13,AF3-SMI;HighFold1;HighFold2;HighFold3;AfCycDesign;CyclicBoltz1;CABS-dock,AF3-SMI;HighFold1;HighFold2;HighFold3;AfCycDesign;CyclicBoltz1;CABS-dock
+9HNZ,Disulfide,Noncanonical,,2_11,AF3-SMI;HighFold3;CyclicBoltz1,AF3-SMI;HighFold3;CyclicBoltz1
+9HO0,Disulfide,Noncanonical,,2_11,AF3-SMI;HighFold3;CyclicBoltz1,AF3-SMI;HighFold3;CyclicBoltz1
+9HO1,Disulfide,Noncanonical,,2_11,AF3-SMI;HighFold3;CyclicBoltz1,AF3-SMI;HighFold3;CyclicBoltz1
+9HO2,Disulfide,Standard,,3_12,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock
+9HO3,Disulfide,Noncanonical,C-terminal aldehyde; NO is Fe-bound,3_12,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1
+9KDF,Other covalent,Standard,,1_9,AF3-SMI;CyclicBoltz1,AF3-SMI;CyclicBoltz1
+9KFI,Disulfide,Standard,,10_15,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1
+9KFK,Disulfide,Standard,,10_15,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1
+9LN7,Disulfide,Standard,,2_7/1_15,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock
+9PHD,Disulfide,Noncanonical,,1_15,AF3-SMI;HighFold3;CyclicBoltz1,AF3-SMI;HighFold3;CyclicBoltz1
+9PHQ,Head-to-tail,Standard,,1_13,AF3-SMI;HighFold1;HighFold2;HighFold3;AfCycDesign;CyclicBoltz1;CABS-dock,AF3-SMI;HighFold1;HighFold2;HighFold3;AfCycDesign;CyclicBoltz1;CABS-dock
+9PHS,Head-to-tail,Noncanonical,,1_19,AF3-SMI;HighFold2;HighFold3;CyclicBoltz1,AF3-SMI;HighFold2;HighFold3;CyclicBoltz1
+9PHT,Head-to-tail,Noncanonical,,1_19,AF3-SMI;HighFold2;HighFold3;CyclicBoltz1,AF3-SMI;HighFold2;HighFold3;CyclicBoltz1
+9DZJ,Disulfide,Standard,,1_17,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock
+7QVM,Disulfide,Noncanonical,NH2,1_6,AF3-SMI;HighFold3;CyclicBoltz1,AF3-SMI;HighFold3;CyclicBoltz1
+8RE5,Disulfide,Standard,,3_12,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock
+8RE6,Disulfide,Standard,,3_12,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock
+8RE8,Disulfide,Standard,,3_12,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock
+8RE9,Disulfide,Standard,,3_12,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock
+8RE7,Disulfide,Standard,,3_12,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock
+7R1V,Other covalent,Standard,,1_4/6_8,AF3-SMI;CyclicBoltz1,AF3-SMI;CyclicBoltz1
+7YBB,Disulfide,Standard,,3_12,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock
+9B0A,Disulfide,Standard,,1_18,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock
+8DA0,Disulfide,Standard,,3_7,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock
+8ZBI,Disulfide,Standard,,1_12,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock
+7WIC,Disulfide,Standard,,3_14,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock
+8IBO,Other covalent,Noncanonical,,1_8,AF3-SMI;CyclicBoltz1,AF3-SMI;CyclicBoltz1
+8GHO,Disulfide,Standard,,3_8,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock,AF3-SMI;HighFold1;HighFold2;HighFold3;CyclicBoltz1;CABS-dock

@@ -1,0 +1,22 @@
+{
+  "name": "8uui",
+  "modelSeeds": [
+    1
+  ],
+  "sequences": [
+    {
+      "protein": {
+        "id": "Z",
+        "sequence": "RERCVRNYGHEFCQNWYW"
+      }
+    },
+    {
+      "protein": {
+        "id": "A",
+        "sequence": "SPAWTQCQQLSQKLCTLAWSVPHIQCGDGCDPQGLRDNSQFCLQRIHQGLIFYEKLLGSDIFTGEPSLLPDSPVGQLHASLLGLSQLLQPQPWQRLLLRFKILRSLQAFVAVAARVFAHGAATLS"
+      }
+    }
+  ],
+  "dialect": "alphafold3",
+  "version": 1
+}

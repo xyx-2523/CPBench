@@ -1,0 +1,25 @@
+version: 1
+sequences:
+- protein:
+    id: A
+    sequence: EVQLVESGGGLVQPGGSLRLSCAASGFTFSSYWMHWVRQAPGKGLEWIGEIKPSNELTNVHEKFKDRFTISVDKAKNSAYLQMNSLRAEDTAVYYCTRTITTTEGYWFFDVWGQGTLVTVSS
+    msa: msa/8gho_A.csv
+- protein:
+    id: B
+    sequence: SGDIQLTQSPSSLSASVGDRVTITCRASESVDYYGSSLLQWYQQKPGKAPKLLIYAASKLASGVPSRFSGSGSGTDFTLTISSLQPEDFATYYCQQTRKAYTFGQGTKLEIKTGSENLYFQ
+    msa: msa/8gho_B.csv
+- protein:
+    id: C
+    sequence: GDCRSSTCEGLDLLRKI
+    msa: empty
+    cyclic: true
+constraints:
+- bond:
+    atom1:
+    - C
+    - 3
+    - SG
+    atom2:
+    - C
+    - 8
+    - SG

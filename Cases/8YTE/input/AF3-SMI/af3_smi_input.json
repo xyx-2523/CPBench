@@ -1,0 +1,22 @@
+{
+  "name": "8yte",
+  "modelSeeds": [
+    1
+  ],
+  "sequences": [
+    {
+      "protein": {
+        "id": "A",
+        "sequence": "VSFPASVQLHTAVEMHHWCIPFSVDGQPAPSLRWLFNGSVLNETSFIFTEFLEPAANETVRHGCLRLNQPTHVNNGNYTLLAANPFGQASASIMAAFM"
+      }
+    },
+    {
+      "ligand": {
+        "id": "Z",
+        "smiles": "O=C(N[C@@H](CC1=CC=CC=C1)C(N[C@@H](CC(C)C)C(N[C@@H](CC2=CC=C(C=C2)O)C(N3[C@@H](CCC3)C(N[C@@H](CC4=CNC=N4)C(NCC(N[C@@H](CC5=CC=CC=C5)C(N[C@@H](CC6=CC=C(C=C6)O)C(NCC(N[C@@H]([C@@H](C)CC)C(N[C@@H](C(C)C)C(N[C@@H](CSC7)C(NCC(N)=O)=O)=O)=O)=O)=O)=O)=O)=O)=O)=O)=O)=O)[C@H](CC8=CC=CC=C8)NC7=O"
+      }
+    }
+  ],
+  "dialect": "alphafold3",
+  "version": 1
+}

@@ -1,0 +1,21 @@
+version: 1
+sequences:
+- protein:
+    id: A
+    sequence: VTGDTDQPIHIESDQQSLDMQGNVVTFTGNVIVTQGTIKINADKVVVTRPGGEQGKEVIDGYGKPATFYQMQDNGKPVEGHASQMHYELAKDFVVLTGNAYLQQVDSNIKGDKITYLVKEQKMQAFSD
+    msa: msa/8gak_A.a3m
+- protein:
+    id: B
+    sequence: GSKPVPIIACNRKTGKCTRI
+    msa: empty
+    cyclic: true
+constraints:
+- bond:
+    atom1:
+    - B
+    - 10
+    - SG
+    atom2:
+    - B
+    - 17
+    - SG

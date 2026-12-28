@@ -1,0 +1,54 @@
+version: 1
+sequences:
+- protein:
+    id: A
+    sequence: TSNAVLTFIYFVVCIIGLCGNTLVIYVILRYAKMKTITNIYILNLAIANELFMLGLPFLAMQVALEHWPFGKAICRVVMTVDGINQFTSIFCLTVMSIDRYLAVVHPIKSAKWRRPRTAKMITMAVWGVSLLVILPIMIYAGLRSNQWGRSSCTINWPGESGAWYTGFIIYTFILGFLVPLTIICLCYLFIIIKVKSSSKRKKSEKKVTRMVSIVVAVFIFCWLPFYIFNVSSVSMAISPTPALKGMFDFVVVLTYANSCANPILYAFLDDNFKKSFQNVLCLVKVSASTDYWQNWTFGGGIVNAVNGSGGNYSVNWSNTGNFVVGKGWTTGSPFRTINYNAGVWAPNGNGYLTLYGWTRSPLIEYYVVDSWGTYRPTGTYKGTVKSDGGTYDIYTTTRYNAPSIDGDDTTFTQYWSVRQSKRPTGSNATITFTNHVNAWKSHGMNLGSNWAYQVMATEGYQSSGSSNVTVW
+    msa: msa/7xna_A.csv
+- protein:
+    id: B
+    sequence: FCYWKTCY
+    msa: empty
+    cyclic: true
+    modifications:
+    - position: 1
+      ccd: PPN
+    - position: 2
+      ccd: DCY
+    - position: 4
+      ccd: DTR
+    - position: 8
+      ccd: DTY
+- ligand:
+    id: X
+    ccd: ACE
+- ligand:
+    id: Y
+    ccd: NH2
+constraints:
+- bond:
+    atom1:
+    - B
+    - 2
+    - SG
+    atom2:
+    - B
+    - 7
+    - SG
+- bond:
+    atom1:
+    - X
+    - 1
+    - C
+    atom2:
+    - B
+    - 1
+    - N
+- bond:
+    atom1:
+    - B
+    - 8
+    - C
+    atom2:
+    - Y
+    - 1
+    - N

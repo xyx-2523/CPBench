@@ -1,0 +1,22 @@
+{
+  "name": "8gak",
+  "modelSeeds": [
+    1
+  ],
+  "sequences": [
+    {
+      "protein": {
+        "id": "Z",
+        "sequence": "GSKPVPIIACNRKTGKCTRI"
+      }
+    },
+    {
+      "protein": {
+        "id": "A",
+        "sequence": "VTGDTDQPIHIESDQQSLDMQGNVVTFTGNVIVTQGTIKINADKVVVTRPGGEQGKEVIDGYGKPATFYQMQDNGKPVEGHASQMHYELAKDFVVLTGNAYLQQVDSNIKGDKITYLVKEQKMQAFSD"
+      }
+    }
+  ],
+  "dialect": "alphafold3",
+  "version": 1
+}

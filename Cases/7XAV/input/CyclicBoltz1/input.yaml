@@ -1,0 +1,24 @@
+version: 1
+sequences:
+- protein:
+    id: A
+    sequence: SNAVLTFIYFVVCIIGLCGNTLVIYVILRYAKMKTITNIYILNLAIADELFMLGLPFLAMQVALVHWPFGKAICRVVMTVDGINQFTSIFCLTVMSIDRYLAVVHPIKSAKWRRPRTAKMITMAVWGVSLLVILPIMIYAGLRSNQWGRSSCTINWPWYTGFIIYTFILGFLVPLTIICLCYLFIIIKVKSSGIRVGSSKRKKSEKKVTRMVSIVVAVFIFCWLPFYIFNVSSVSMAISPTPALKGMFDFVVVLTYANSCANPILYAFLSDNFKKSFQNV
+    msa: msa/7xav_A.csv
+- protein:
+    id: F
+    sequence: CYWKVC
+    msa: empty
+    cyclic: true
+    modifications:
+    - position: 3
+      ccd: DTR
+constraints:
+- bond:
+    atom1:
+    - F
+    - 1
+    - SG
+    atom2:
+    - F
+    - 6
+    - SG

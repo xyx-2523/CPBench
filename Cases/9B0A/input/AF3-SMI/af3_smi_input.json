@@ -1,0 +1,22 @@
+{
+  "name": "9b0a",
+  "modelSeeds": [
+    1
+  ],
+  "sequences": [
+    {
+      "protein": {
+        "id": "A",
+        "sequence": "SSSQVQLVESGGGLVQAGGSLRLSCAASGFPVYWNSMYWYRQAPGKEREWVAAITSQGGGTEYADSVKGRFTISRDNAKNTVYLQMNSLKPEDTAVYYCTVGVGVSYRGQGTQVTVSAGR"
+      }
+    },
+    {
+      "ligand": {
+        "id": "Z",
+        "smiles": "CC[C@H](C)[C@@H]1NC(=O)[C@@H]2CCCN2C(=O)CNC(=O)[C@@H](N)CSSC[C@@H](C=O)NC(=O)[C@@H]2CCCN2C(=O)CNC(=O)[C@@H]2CCCN2C(=O)[C@H](C)NC(=O)[C@H](Cc2ccccc2)NC(=O)[C@H](CC(C)C)NC(=O)CNC(=O)[C@H](CC(N)=O)NC(=O)[C@H](CCC(=O)O)NC(=O)[C@H](CC(=O)O)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](C(C)C)NC(=O)[C@@H]2CCCN2C1=O"
+      }
+    }
+  ],
+  "dialect": "alphafold3",
+  "version": 1
+}

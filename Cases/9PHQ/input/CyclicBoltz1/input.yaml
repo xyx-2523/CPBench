@@ -1,0 +1,21 @@
+version: 1
+sequences:
+- protein:
+    id: B
+    sequence: GLFGAIAGFIEGGWTGMIDGWYGYHHQNEQGSGYAADQKSTQNAINGITNKVNTVIEKMNGKEFNKLEKRMENLNKKVDDGFLDIWTYNAELLVLLENERTLDFHDSNVKNLYEKVKSQLKNNAKEIGNGCFEFYHKCDNECMESVRNGTYDYPKYSEESKLNRE
+    msa: msa/9phq_B.a3m
+- protein:
+    id: G
+    sequence: LYEDPLGVAGGMG
+    msa: empty
+    cyclic: true
+constraints:
+- bond:
+    atom1:
+    - G
+    - 1
+    - N
+    atom2:
+    - G
+    - 13
+    - C
